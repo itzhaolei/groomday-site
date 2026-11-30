@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="apple-itunes-app" content="app-id=6827575268">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GroomDay — журнал записей для грумера, который работает один (iPhone, iPad)</title>
+<meta name="description" content="GroomDay — журнал записей для грумера, который работает один. Весь день на одном экране, запись ставится одним касанием, две собаки идут параллельно, если время пересекается. В карточке клиента хранятся порода, дата следующей прививки и фото до и после. Без аккаунта, без облака, без подписки.">
+<link rel="canonical" href="https://itzhaolei.github.io/groomday-site/ru/">
+<link rel="alternate" hreflang="en" href="https://itzhaolei.github.io/groomday-site/">
+<link rel="alternate" hreflang="ru" href="https://itzhaolei.github.io/groomday-site/ru/">
+<link rel="alternate" hreflang="fr" href="https://itzhaolei.github.io/groomday-site/fr/">
+<link rel="alternate" hreflang="de" href="https://itzhaolei.github.io/groomday-site/de/">
+<link rel="alternate" hreflang="es" href="https://itzhaolei.github.io/groomday-site/es/">
+<link rel="alternate" hreflang="it" href="https://itzhaolei.github.io/groomday-site/it/">
+<link rel="alternate" hreflang="ja" href="https://itzhaolei.github.io/groomday-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://itzhaolei.github.io/groomday-site/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://itzhaolei.github.io/groomday-site/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://itzhaolei.github.io/groomday-site/">
+<link rel="alternate" hreflang="zh-Hant" href="https://itzhaolei.github.io/groomday-site/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://itzhaolei.github.io/groomday-site/">
+<meta name="theme-color" content="#FBFBF8">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GroomDay">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="GroomDay — журнал записей для грумера, который работает один">
+<meta property="og:description" content="Весь день на одном экране, две собаки параллельно, если время пересекается. Карточка клиента с породой, прививками и фото до и после.">
+<meta property="og:url" content="https://itzhaolei.github.io/groomday-site/ru/">
+<meta property="og:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GroomDay — журнал записей для грумера, который работает один">
+<meta name="twitter:description" content="Весь день на одном экране, две собаки параллельно, если время пересекается. Карточка клиента с породой, прививками и фото до и после.">
+<meta name="twitter:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+
+<link rel="apple-touch-icon" href="../img/1-day-iphone.png">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#FBFBF8;
+    --card:#FFFFFF;
+    --ink:#16161A;
+    --muted:#67676F;
+    --line:#E6E6E0;
+    --accent:#1F6B57;
+    --accent-soft:#E9F1EE;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px;width:100%}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,248,.92);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav{display:flex;gap:22px;font-size:15px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  @media (max-width:640px){ nav{display:none} }
+
+  main{padding:48px 0 72px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.24;letter-spacing:-.015em;margin:0 0 14px}
+  .lede{color:var(--muted);font-size:1.05rem;margin:0 0 26px;max-width:42em}
+  h2{font-size:1.3rem;letter-spacing:-.01em;margin:44px 0 12px}
+  h3{font-size:1.02rem;margin:22px 0 6px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:7px}
+
+  .summary{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0 0 8px}
+  @media (max-width:640px){ .summary{grid-template-columns:1fr} }
+  .summary div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .summary b{display:block;font-size:.78rem;letter-spacing:.06em;color:var(--muted);margin-bottom:4px;font-weight:600}
+  .summary span{font-size:.97rem}
+
+  .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 0}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;
+    padding:12px 20px;border-radius:12px;font-size:15.5px}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+
+  .note{background:var(--accent-soft);border-radius:12px;padding:16px 18px;margin:26px 0;font-size:.97rem}
+  .note p:last-child{margin-bottom:0}
+
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{cursor:pointer;font-weight:600;font-size:1rem}
+  details p{margin:10px 0 0;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+
+  @media print{
+    header,footer,.cta,.summary,nav{display:none}
+    body{background:#fff}
+    main{padding:0}
+  }
+</style></head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../"><span class="dot"></span>GroomDay</a>
+    <nav>
+      <a href="./">О приложении</a>
+      <a href="support.html">Поддержка</a>
+      <a href="../privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <span class="eyebrow">Грумер, который работает один</span>
+  <h1>Весь день — на одном экране</h1>
+  <p class="lede">Бумажный журнал, календарь в телефоне, блокнот: записи расходятся по трём местам, и забывается в итоге клиент. В GroomDay остаётся только то, что действительно нужно одному человеку. Без аккаунта, без облака, без подписки.</p>
+
+  <div class="summary">
+    <div><b>Аккаунт</b><span>Не нужен — открыл и работаешь</span></div>
+    <div><b>Цена</b><span>Одна покупка, не подписка</span></div>
+    <div><b>Фото</b><span>Остаются на этом устройстве</span></div>
+    <div><b>Интерфейс</b><span>Русский</span></div>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/ru/app/id6827575268">Скачать в App Store</a>
+    <a class="btn ghost" href="support.html">Частые вопросы</a>
+  </div>
+
+  <h2>Что внутри</h2>
+
+  <h3>День</h3>
+  <p>Записи на сегодня стоят по времени на одном экране, шаг — 30 минут. Касание по свободному слоту ставит запись, часы вне работы сами гаснут. Если две собаки пересекаются по времени, экран делится на две колонки: та, что сохнет, и та, что вот-вот зайдёт, видны одновременно — держать это в голове не нужно.</p>
+
+  <h3>Карточка клиента</h3>
+  <p>Порода, день рождения, последний визит, сумма за всё время — на одной карточке. Если из одного дома приходят три собаки, клиент один, а собаки перечислены ниже: адрес и телефон заполняются один раз.</p>
+
+  <h3>Прививки</h3>
+  <p>Для каждой собаки — дата прививки и дата следующей. То, что подходит к сроку, поднимается в начало списка: вопрос «бешенство уже сделали?» больше не набирается каждый месяц заново.</p>
+
+  <h3>Фото до и после</h3>
+  <p>Одно фото до, одно после — с каждого визита. Сравнение на весь экран, щипком можно приблизить текстуру шерсти и края. Фото никуда не отправляются: они остаются в телефоне.</p>
+
+  <h3>Прайс и выручка</h3>
+  <p>Цены на услуги задаются один раз, переспрашивать на каждой записи не нужно. Итог за день и выручка за неделю считаются вместе — в конце месяца не надо перелистывать бумажный журнал.</p>
+
+  <h3>Заметка с прошлого визита</h3>
+  <p>То, что вы записали после стрижки, идёт следом за собакой: в карточке визита рядом остаются дата, сумма и то, как именно стригли. А в записи на сегодня сразу видна заметка и дата прошлого раза — собака уже на столе, и то, о чём просили три визита назад, всё ещё перед глазами.</p>
+
+  <h3>Резервная копия и новый телефон</h3>
+  <p>Весь журнал выгружается в один файл; на новом телефоне он восстанавливается из того же файла, вместе с фото. Перед восстановлением GroomDay сохраняет копию журнала, который уже есть на телефоне, — ошибку можно отыграть назад. Перед удалением карточки клиента копия тоже создаётся автоматически: история и фото остаются доступными.</p>
+
+  <div class="note">
+    <p><b>О данных:</b> нет аккаунта, нет сервера, нет синхронизации с облаком и нет рекламных SDK. Список клиентов и их фото не покидают это устройство. Плата за это — переезд на новый телефон через собственный файл копии, поэтому «Настройки → Сохранить в файл» стоит нажимать раз в неделю.</p>
+  </div>
+
+  <h2>Цена</h2>
+  <p>Бесплатная версия хранит до 8 клиентов и работает без ограничения по времени. Pro — <b>одна покупка</b>: клиенты без ограничений, экспорт в CSV и недельный отчёт по выручке. Подписки нет, автоматических списаний нет. Ориентир — 2,99 доллара США; сумма в App Store вашей страны имеет приоритет.</p>
+
+  <h2>Частые вопросы</h2>
+
+  <details>
+    <summary>Клиенту нужно ставить приложение?</summary>
+    <p>Нет. Клиент ничего не устанавливает, аккаунта и входа у него нет. Напоминание — это текст, который вы составляете в приложении и отправляете сами через SMS: содержание остаётся за вами.</p>
+  </details>
+
+  <details>
+    <summary>Где хранятся данные?</summary>
+    <p>В закрытом хранилище приложения на этом устройстве. На сервер ничего не уходит. Для нового телефона журнал переносится выгруженным файлом копии.</p>
+  </details>
+
+  <details>
+    <summary>Это подписка?</summary>
+    <p>Нет. Pro оплачивается один раз и остаётся навсегда: ни месячного платежа, ни автопродления.</p>
+  </details>
+
+  <details>
+    <summary>Можно вести журнал вдвоём?</summary>
+    <p>Пока нет. GroomDay исходит из простого правила: один человек, одно устройство, один журнал. Два человека с двумя телефонами — это два разных журнала.</p>
+  </details>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/ru/app/id6827575268">Посмотреть GroomDay в App Store</a>
+    <a class="btn ghost" href="../grooming-price-calculator.html">Сначала посчитать цену</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    GroomDay — журнал записей для грумера, который работает один ·
+    <a href="../">English</a> ·
+    <a href="../ja/">日本語</a> ·
+    <a href="../ko/">한국어</a> ·
+    <a href="../de/">Deutsch</a> ·
+    <a href="../es/">Español</a> ·
+    <a href="../it/">Italiano</a> ·
+    <a href="../pt/">Português</a> ·
+    <a href="../fr/">Français</a> ·
+    <a href="../zh-Hant/">繁體中文</a> ·
+    <a href="support.html">Поддержка</a>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "GroomDay",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "ru",
+      "url": "https://apps.apple.com/ru/app/id6827575268",
+      "description": "Журнал записей для грумера, который работает один: день, карточки клиентов, прививки, фото до и после, выручка, резервная копия.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Клиенту нужно ставить приложение?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Нет. Клиент ничего не устанавливает, аккаунта и входа у него нет." }
+        },
+        {
+          "@type": "Question",
+          "name": "Где хранятся данные?",
+          "acceptedAnswer": { "@type": "Answer", "text": "В закрытом хранилище приложения на этом устройстве. На сервер ничего не уходит." }
+        },
+        {
+          "@type": "Question",
+          "name": "Это подписка?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Нет. Pro оплачивается один раз и остаётся навсегда: ни месячного платежа, ни автопродления." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "GroomDay", "item": "https://itzhaolei.github.io/groomday-site/" },
+        { "@type": "ListItem", "position": 2, "name": "Русский", "item": "https://itzhaolei.github.io/groomday-site/ru/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

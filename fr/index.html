@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="apple-itunes-app" content="app-id=6827575268">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GroomDay — le carnet de rendez-vous du toiletteur qui travaille seul (iPhone, iPad)</title>
+<meta name="description" content="GroomDay est le carnet de rendez-vous d'un toiletteur canin qui travaille seul. La journée entière sur un écran, un créneau qui se remplit d'un tap, deux chiens en parallèle quand les horaires se chevauchent. La fiche client garde la race, la date du prochain vaccin et les photos avant/après. Sans compte, sans cloud, sans abonnement.">
+<link rel="canonical" href="https://itzhaolei.github.io/groomday-site/fr/">
+<link rel="alternate" hreflang="en" href="https://itzhaolei.github.io/groomday-site/">
+<link rel="alternate" hreflang="fr" href="https://itzhaolei.github.io/groomday-site/fr/">
+<link rel="alternate" hreflang="ru" href="https://itzhaolei.github.io/groomday-site/ru/">
+<link rel="alternate" hreflang="de" href="https://itzhaolei.github.io/groomday-site/de/">
+<link rel="alternate" hreflang="es" href="https://itzhaolei.github.io/groomday-site/es/">
+<link rel="alternate" hreflang="it" href="https://itzhaolei.github.io/groomday-site/it/">
+<link rel="alternate" hreflang="ja" href="https://itzhaolei.github.io/groomday-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://itzhaolei.github.io/groomday-site/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://itzhaolei.github.io/groomday-site/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://itzhaolei.github.io/groomday-site/">
+<link rel="alternate" hreflang="zh-Hant" href="https://itzhaolei.github.io/groomday-site/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://itzhaolei.github.io/groomday-site/">
+<meta name="theme-color" content="#FBFBF8">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GroomDay">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="GroomDay — le carnet de rendez-vous du toiletteur qui travaille seul">
+<meta property="og:description" content="La journée entière sur un écran, deux chiens en parallèle quand les horaires se chevauchent. Fiche client avec race, vaccins et photos avant/après.">
+<meta property="og:url" content="https://itzhaolei.github.io/groomday-site/fr/">
+<meta property="og:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GroomDay — le carnet de rendez-vous du toiletteur qui travaille seul">
+<meta name="twitter:description" content="La journée entière sur un écran, deux chiens en parallèle quand les horaires se chevauchent. Fiche client avec race, vaccins et photos avant/après.">
+<meta name="twitter:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+
+<link rel="apple-touch-icon" href="../img/1-day-iphone.png">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#FBFBF8;
+    --card:#FFFFFF;
+    --ink:#16161A;
+    --muted:#67676F;
+    --line:#E6E6E0;
+    --accent:#1F6B57;
+    --accent-soft:#E9F1EE;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px;width:100%}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,248,.92);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav{display:flex;gap:22px;font-size:15px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  @media (max-width:640px){ nav{display:none} }
+
+  main{padding:48px 0 72px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.24;letter-spacing:-.015em;margin:0 0 14px}
+  .lede{color:var(--muted);font-size:1.05rem;margin:0 0 26px;max-width:42em}
+  h2{font-size:1.3rem;letter-spacing:-.01em;margin:44px 0 12px}
+  h3{font-size:1.02rem;margin:22px 0 6px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:7px}
+
+  .summary{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0 0 8px}
+  @media (max-width:640px){ .summary{grid-template-columns:1fr} }
+  .summary div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .summary b{display:block;font-size:.78rem;letter-spacing:.06em;color:var(--muted);margin-bottom:4px;font-weight:600}
+  .summary span{font-size:.97rem}
+
+  .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 0}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;
+    padding:12px 20px;border-radius:12px;font-size:15.5px}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+
+  .note{background:var(--accent-soft);border-radius:12px;padding:16px 18px;margin:26px 0;font-size:.97rem}
+  .note p:last-child{margin-bottom:0}
+
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{cursor:pointer;font-weight:600;font-size:1rem}
+  details p{margin:10px 0 0;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+
+  @media print{
+    header,footer,.cta,.summary,nav{display:none}
+    body{background:#fff}
+    main{padding:0}
+  }
+</style></head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../"><span class="dot"></span>GroomDay</a>
+    <nav>
+      <a href="./">L'application</a>
+      <a href="support.html">Aide</a>
+      <a href="../privacy.html">Confidentialité</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <span class="eyebrow">Toiletteur canin, seul au salon</span>
+  <h1>Toute la journée sur un seul écran</h1>
+  <p class="lede">Un carnet papier, l'agenda du téléphone, un bloc-notes : les rendez-vous se dispersent sur trois supports, et c'est le client qu'on finit par oublier. GroomDay ne garde que ce dont une personne seule a besoin. Pas de compte, pas de cloud, pas d'abonnement.</p>
+
+  <div class="summary">
+    <div><b>Compte</b><span>Aucun — l'app s'ouvre telle quelle</span></div>
+    <div><b>Prix</b><span>Un achat unique, pas un abonnement</span></div>
+    <div><b>Photos</b><span>Restent sur cet appareil</span></div>
+    <div><b>Interface</b><span>Français</span></div>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/fr/app/id6827575268">Télécharger sur l'App Store</a>
+    <a class="btn ghost" href="support.html">Questions fréquentes</a>
+  </div>
+
+  <h2>Ce qu'il y a dedans</h2>
+
+  <h3>La journée</h3>
+  <p>Les rendez-vous du jour sont rangés par heure sur un seul écran, par tranches de 30 minutes. Un tap sur un créneau libre et le rendez-vous y est posé ; les heures hors ouverture s'estompent d'elles-mêmes. Quand deux chiens se chevauchent, l'écran se coupe en deux colonnes : celui qui sèche et celui qui arrive restent visibles en même temps, sans avoir à s'en souvenir de tête.</p>
+
+  <h3>La fiche client</h3>
+  <p>Race, date de naissance, dernière visite, total facturé depuis le début : tout tient sur une fiche. Un foyer qui amène trois chiens n'a qu'un seul client, avec les chiens listés en dessous — adresse et téléphone saisis une seule fois.</p>
+
+  <h3>Les vaccins</h3>
+  <p>Pour chaque chien, la date de vaccination et celle de la prochaine échéance. Ce qui arrive à terme remonte en haut de la liste : « le rappel de rage est-il fait ? » ne se retape plus chaque mois.</p>
+
+  <h3>Les photos avant / après</h3>
+  <p>Une photo avant, une photo après, à chaque passage. Comparaison plein écran, pincement pour zoomer sur la texture et les finitions. Les photos ne sont pas envoyées : elles restent dans l'appareil.</p>
+
+  <h3>Tarifs et recettes</h3>
+  <p>Les prestations sont tarifées une fois pour toutes, plus besoin de redemander à chaque rendez-vous. Le total du jour et la recette de la semaine se calculent ensemble — fin de mois sans repasser sur le carnet papier.</p>
+
+  <h3>La note de la dernière visite</h3>
+  <p>Ce que vous écrivez après une coupe suit le chien : la fiche de la visite garde la date, le montant et la façon dont c'était fait. Et sur le rendez-vous du jour, la note et la date de la fois précédente s'affichent d'emblée — le chien est sur la table, et ce qui avait été demandé il y a trois passages est encore sous les yeux.</p>
+
+  <h3>Sauvegarde et changement de téléphone</h3>
+  <p>Tout le carnet s'exporte en un fichier ; on le réimporte sur le nouveau téléphone, photos comprises. Avant de restaurer, GroomDay enregistre une copie du carnet déjà présent, donc un mauvais choix reste réversible. Supprimer une fiche client crée aussi une copie automatique : l'historique et les photos restent récupérables.</p>
+
+  <div class="note">
+    <p><b>À propos des données :</b> pas de compte, pas de serveur, pas de synchronisation cloud, pas de SDK publicitaire. La liste de vos clients et leurs photos ne quittent pas cet appareil. En contrepartie, le changement de téléphone passe par votre propre fichier de sauvegarde — « Réglages → Sauvegarder dans un fichier » vaut un tap par semaine.</p>
+  </div>
+
+  <h2>Prix</h2>
+  <p>La version gratuite enregistre jusqu'à 8 clients, sans limite de durée. Pro est un <b>achat unique</b> : clients illimités, export CSV et récapitulatif hebdomadaire des recettes. Pas d'abonnement, pas de prélèvement automatique. Tarif de référence 2,99 $ US ; le montant affiché dans l'App Store de votre pays fait foi.</p>
+
+  <h2>Questions fréquentes</h2>
+
+  <details>
+    <summary>Le client doit-il installer l'application ?</summary>
+    <p>Non. Le client n'installe rien, n'a ni compte ni mot de passe. Le rappel est un texte que vous générez dans l'app et envoyez vous-même par SMS : le contenu vous appartient.</p>
+  </details>
+
+  <details>
+    <summary>Où sont stockées les données ?</summary>
+    <p>Dans l'espace privé de l'application, sur cet appareil. Rien n'est envoyé à un serveur. Pour changer de téléphone, on transfère le fichier de sauvegarde exporté.</p>
+  </details>
+
+  <details>
+    <summary>Est-ce un abonnement ?</summary>
+    <p>Non. Pro est payé une fois et le reste : ni mensualité, ni renouvellement automatique.</p>
+  </details>
+
+  <details>
+    <summary>À deux sur le salon, peut-on partager le carnet ?</summary>
+    <p>Pas pour l'instant. GroomDay part d'un principe simple : une personne, un appareil, un carnet. Deux personnes avec deux téléphones, ce sont deux carnets séparés.</p>
+  </details>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/fr/app/id6827575268">Voir GroomDay sur l'App Store</a>
+    <a class="btn ghost" href="../grooming-price-calculator.html">Calculer un tarif d'abord</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    GroomDay — le carnet de rendez-vous du toiletteur qui travaille seul ·
+    <a href="../">English</a> ·
+    <a href="../ja/">日本語</a> ·
+    <a href="../ko/">한국어</a> ·
+    <a href="../de/">Deutsch</a> ·
+    <a href="../es/">Español</a> ·
+    <a href="../it/">Italiano</a> ·
+    <a href="../pt/">Português</a> ·
+    <a href="../ru/">Русский</a> ·
+    <a href="../zh-Hant/">繁體中文</a> ·
+    <a href="support.html">Aide</a>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "GroomDay",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "fr",
+      "url": "https://apps.apple.com/fr/app/id6827575268",
+      "description": "Carnet de rendez-vous d'un toiletteur canin qui travaille seul : journée, fiches clients, vaccins, photos avant/après, recettes, sauvegarde complète.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Le client doit-il installer l'application ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. Le client n'installe rien et n'a ni compte ni mot de passe." }
+        },
+        {
+          "@type": "Question",
+          "name": "Où sont stockées les données ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Dans l'espace privé de l'application, sur cet appareil. Rien n'est envoyé à un serveur." }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-ce un abonnement ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. Pro est payé une fois et le reste : ni mensualité, ni renouvellement automatique." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "GroomDay", "item": "https://itzhaolei.github.io/groomday-site/" },
+        { "@type": "ListItem", "position": 2, "name": "Français", "item": "https://itzhaolei.github.io/groomday-site/fr/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
