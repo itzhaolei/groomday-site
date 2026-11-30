@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta name="apple-itunes-app" content="app-id=6827575268">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GroomDay — 一個人開店的寵物美容師，一整天的預約本（iPhone・iPad）</title>
+<meta name="description" content="GroomDay 是給一個人開店的寵物美容師用的預約本。一整天的預約同一頁看完，點空格就能排，時段重疊的兩隻狗分欄並排。客戶卡上留著犬種、疫苗到期日、每次到店的前後照片。不用註冊、不上傳雲端、沒有訂閱。">
+<link rel="canonical" href="https://itzhaolei.github.io/groomday-site/zh-Hant/">
+<link rel="alternate" hreflang="en" href="https://itzhaolei.github.io/groomday-site/">
+<link rel="alternate" hreflang="zh-Hant" href="https://itzhaolei.github.io/groomday-site/zh-Hant/">
+<link rel="alternate" hreflang="ja" href="https://itzhaolei.github.io/groomday-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://itzhaolei.github.io/groomday-site/ko/">
+<link rel="alternate" hreflang="de" href="https://itzhaolei.github.io/groomday-site/de/">
+<link rel="alternate" hreflang="es" href="https://itzhaolei.github.io/groomday-site/es/">
+<link rel="alternate" hreflang="it" href="https://itzhaolei.github.io/groomday-site/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://itzhaolei.github.io/groomday-site/pt/">
+<link rel="alternate" hreflang="x-default" href="https://itzhaolei.github.io/groomday-site/">
+<meta name="theme-color" content="#FBFBF8">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GroomDay">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="GroomDay — 一個人開店的寵物美容師，一整天的預約本">
+<meta property="og:description" content="一整天的預約同一頁看完，點空格就能排，時段重疊的兩隻狗分欄並排。客戶卡上留著犬種、疫苗到期日、每次到店的前後照片。">
+<meta property="og:url" content="https://itzhaolei.github.io/groomday-site/zh-Hant/">
+<meta property="og:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GroomDay — 一個人開店的寵物美容師，一整天的預約本">
+<meta name="twitter:description" content="一整天的預約同一頁看完，點空格就能排，時段重疊的兩隻狗分欄並排。客戶卡上留著犬種、疫苗到期日、每次到店的前後照片。">
+<meta name="twitter:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+
+<link rel="apple-touch-icon" href="../img/1-day-iphone.png">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#FBFBF8;
+    --card:#FFFFFF;
+    --ink:#16161A;
+    --muted:#67676F;
+    --line:#E6E6E0;
+    --accent:#1F6B57;
+    --accent-soft:#E9F1EE;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"PingFang TC","Noto Sans TC",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px;width:100%}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,248,.92);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav{display:flex;gap:22px;font-size:15px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  @media (max-width:640px){ nav{display:none} }
+
+  main{padding:48px 0 72px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.24;letter-spacing:-.015em;margin:0 0 14px}
+  .lede{color:var(--muted);font-size:1.05rem;margin:0 0 26px;max-width:42em}
+  h2{font-size:1.3rem;letter-spacing:-.01em;margin:44px 0 12px}
+  h3{font-size:1.02rem;margin:22px 0 6px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:7px}
+
+  .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 8px}
+  @media (max-width:640px){ .summary{grid-template-columns:1fr} }
+  .summary div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .summary b{display:block;font-size:.78rem;letter-spacing:.06em;color:var(--muted);margin-bottom:4px;font-weight:600}
+  .summary span{font-size:.97rem}
+
+  .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 0}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;
+    padding:12px 20px;border-radius:12px;font-size:15.5px}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+
+  .note{background:var(--accent-soft);border-radius:12px;padding:16px 18px;margin:26px 0;font-size:.97rem}
+  .note p:last-child{margin-bottom:0}
+
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{cursor:pointer;font-weight:600;font-size:1rem}
+  details p{margin:10px 0 0;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+
+  @media print{
+    header,footer,.cta,.summary,nav{display:none}
+    body{background:#fff}
+    main{padding:0}
+  }
+</style></head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../"><span class="dot"></span>GroomDay</a>
+    <nav>
+      <a href="./">應用程式介紹</a>
+      <a href="support.html">支援</a>
+      <a href="privacy.html">隱私權</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <span class="eyebrow">一個人開店的寵物美容師</span>
+  <h1>一整天的預約，都在同一頁</h1>
+  <p class="lede">紙本預約本、手機行事曆、記事本——預約散在三個地方，最後漏掉的是客人。GroomDay 只留下一個人開店真正需要的東西：不用註冊、不上傳雲端、沒有訂閱。</p>
+
+  <div class="summary">
+    <div><b>註冊</b><span>不用——裝好就能用</span></div>
+    <div><b>付款</b><span>一次買斷，不是訂閱</span></div>
+    <div><b>照片</b><span>只留在這台裝置</span></div>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/tw/app/id6827575268">在 App Store 下載</a>
+    <a class="btn ghost" href="support.html">常見問題</a>
+  </div>
+
+  <h2>裡面有什麼</h2>
+
+  <h3>一天的預約</h3>
+  <p>當天的預約按時間排在一個畫面裡，一格 30 分鐘。點空格就能排進一筆，營業時間以外的時段自動淡掉。兩隻狗的時段重疊時，畫面會分成兩欄並排——所以「正在吹毛的這隻」和「等一下要進來的下一隻」同時看得見，不用在腦子裡記。</p>
+
+  <h3>客戶卡</h3>
+  <p>犬種、生日、上次到店、到目前為止的累計金額，收在同一張卡上。同一戶人家帶好幾隻狗來，客戶只有一個，狗一隻一隻列在下面，電話與住址不用重複填。</p>
+
+  <h3>疫苗期限</h3>
+  <p>每隻狗記下接種日與到期日，快到期的會先在名單上跳出來。「請問狂犬病疫苗打了嗎？」這句訊息，不用每個月重打一次。</p>
+
+  <h3>前後照片</h3>
+  <p>每次到店各留一張美容前、一張美容後。全螢幕左右對照，兩指可以放大看毛流與收邊。照片不會上傳，只留在這台裝置裡。</p>
+
+  <h3>價目表與營收</h3>
+  <p>服務項目的價格先設好，排預約時不用每次重問。當天合計與每週營收一起算出來，月底不用再翻一遍紙本。</p>
+
+  <h3>備份與換機</h3>
+  <p>整本預約本匯出成一個檔案，換新手機時用同一個檔案還原回去，照片也一起。還原之前，GroomDay 會先把手機上現在這本存成一份副本，按錯了還回得去。</p>
+
+  <div class="note">
+    <p><b>關於資料：</b>沒有帳號、沒有伺服器、沒有雲端同步，也沒有廣告 SDK。你的客戶名單與照片不會離開這台裝置——代價是換機要靠自己匯出的備份檔，所以「設定 → 備份到檔案」值得每週按一次。</p>
+  </div>
+
+  <h2>價格</h2>
+  <p>免費版最多存 8 位客戶，可以一直用。Pro 是<b>一次買斷</b>，解鎖不限量客戶、CSV 匯出與每週營收報表，沒有訂閱、不會自動扣款。美區定價 US$2.99，各國金額以 App Store 顯示為準。</p>
+
+  <h2>常見問題</h2>
+
+  <details>
+    <summary>客人也要裝這個 App 嗎？</summary>
+    <p>不用。客人什麼都不必裝，也沒有帳號或登入。提醒訊息是你在 App 裡產生文字、自己用簡訊傳出去，內容由你決定。</p>
+  </details>
+
+  <details>
+    <summary>資料存在哪裡？</summary>
+    <p>存在這台裝置的 App 私有空間裡，不會上傳到任何伺服器。換機時用匯出的備份檔自己搬過去。</p>
+  </details>
+
+  <details>
+    <summary>是訂閱制嗎？</summary>
+    <p>不是。Pro 付一次就一直是 Pro，沒有月費、沒有自動續訂。</p>
+  </details>
+
+  <details>
+    <summary>兩個人一起顧店，可以共用嗎？</summary>
+    <p>目前不支援共用。GroomDay 的設計前提是一個人、一台裝置一本帳；兩個人各自用自己的手機，就是兩本帳。</p>
+  </details>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/tw/app/id6827575268">在 App Store 看 GroomDay</a>
+    <a class="btn ghost" href="../grooming-price-calculator.html">先看定價怎麼算</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    GroomDay — 一個人開店的寵物美容師，一整天的預約本 ·
+    <a href="../">English</a> ·
+    <a href="../ja/">日本語</a> ·
+    <a href="../ko/">한국어</a> ·
+    <a href="../de/">Deutsch</a> ·
+    <a href="../es/">Español</a> ·
+    <a href="../it/">Italiano</a> ·
+    <a href="../pt/">Português</a> ·
+    <a href="support.html">支援</a> ·
+    <a href="privacy.html">隱私權</a>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "GroomDay",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "zh-Hant",
+      "url": "https://apps.apple.com/tw/app/id6827575268",
+      "description": "給一個人開店的寵物美容師用的預約本。一天的預約、客戶卡、疫苗到期日、前後照片、營收統計、整本備份。",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "客人也要裝這個 App 嗎？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不用。客人什麼都不必裝，也沒有帳號或登入。" }
+        },
+        {
+          "@type": "Question",
+          "name": "資料存在哪裡？",
+          "acceptedAnswer": { "@type": "Answer", "text": "存在這台裝置的 App 私有空間裡，不會上傳到任何伺服器。換機時用匯出的備份檔自己搬過去。" }
+        },
+        {
+          "@type": "Question",
+          "name": "是訂閱制嗎？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不是。Pro 付一次就一直是 Pro，沒有月費、沒有自動續訂。" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "GroomDay", "item": "https://itzhaolei.github.io/groomday-site/" },
+        { "@type": "ListItem", "position": 2, "name": "繁體中文", "item": "https://itzhaolei.github.io/groomday-site/zh-Hant/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
