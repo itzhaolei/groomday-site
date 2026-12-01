@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta name="apple-itunes-app" content="app-id=6827575268">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GroomDay — 一个人开店的宠物美容师，一整天的日程本（iPhone・iPad）</title>
+<meta name="description" content="GroomDay 是给一个人开店的宠物美容师用的日程本。一整天的预约在同一页看完，点空格就能排，时段重叠的两只狗分栏并排。客户卡上留着品种、疫苗到期日、每次到店的前后照片。不用注册、不上传云端、没有订阅。">
+<link rel="canonical" href="https://itzhaolei.github.io/groomday-site/zh/">
+<link rel="alternate" hreflang="en" href="https://itzhaolei.github.io/groomday-site/">
+<link rel="alternate" hreflang="zh-Hans" href="https://itzhaolei.github.io/groomday-site/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://itzhaolei.github.io/groomday-site/zh-Hant/">
+<link rel="alternate" hreflang="ja" href="https://itzhaolei.github.io/groomday-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://itzhaolei.github.io/groomday-site/ko/">
+<link rel="alternate" hreflang="de" href="https://itzhaolei.github.io/groomday-site/de/">
+<link rel="alternate" hreflang="es" href="https://itzhaolei.github.io/groomday-site/es/">
+<link rel="alternate" hreflang="it" href="https://itzhaolei.github.io/groomday-site/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://itzhaolei.github.io/groomday-site/pt/">
+<link rel="alternate" hreflang="fr" href="https://itzhaolei.github.io/groomday-site/fr/">
+<link rel="alternate" hreflang="ru" href="https://itzhaolei.github.io/groomday-site/ru/">
+<link rel="alternate" hreflang="x-default" href="https://itzhaolei.github.io/groomday-site/">
+<meta name="theme-color" content="#FBFBF8">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GroomDay">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="GroomDay — 一个人开店的宠物美容师，一整天的日程本">
+<meta property="og:description" content="一整天的预约在同一页看完，点空格就能排，时段重叠的两只狗分栏并排。客户卡上留着品种、疫苗到期日、每次到店的前后照片。">
+<meta property="og:url" content="https://itzhaolei.github.io/groomday-site/zh/">
+<meta property="og:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GroomDay — 一个人开店的宠物美容师，一整天的日程本">
+<meta name="twitter:description" content="一整天的预约在同一页看完，点空格就能排，时段重叠的两只狗分栏并排。客户卡上留着品种、疫苗到期日、每次到店的前后照片。">
+<meta name="twitter:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+
+<link rel="apple-touch-icon" href="../img/1-day-iphone.png">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#FBFBF8;
+    --card:#FFFFFF;
+    --ink:#16161A;
+    --muted:#67676F;
+    --line:#E6E6E0;
+    --accent:#1F6B57;
+    --accent-soft:#E9F1EE;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"PingFang SC","Noto Sans SC",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px;width:100%}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,248,.92);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav{display:flex;gap:22px;font-size:15px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  @media (max-width:640px){ nav{display:none} }
+
+  main{padding:48px 0 72px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.24;letter-spacing:-.015em;margin:0 0 14px}
+  .lede{color:var(--muted);font-size:1.05rem;margin:0 0 26px;max-width:42em}
+  h2{font-size:1.3rem;letter-spacing:-.01em;margin:44px 0 12px}
+  h3{font-size:1.02rem;margin:22px 0 6px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:7px}
+
+  .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 8px}
+  @media (max-width:640px){ .summary{grid-template-columns:1fr} }
+  .summary div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .summary b{display:block;font-size:.78rem;letter-spacing:.06em;color:var(--muted);margin-bottom:4px;font-weight:600}
+  .summary span{font-size:.97rem}
+
+  .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 0}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;
+    padding:12px 20px;border-radius:12px;font-size:15.5px}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+
+  .note{background:var(--accent-soft);border-radius:12px;padding:16px 18px;margin:26px 0;font-size:.97rem}
+  .note p:last-child{margin-bottom:0}
+
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{cursor:pointer;font-weight:600;font-size:1rem}
+  details p{margin:10px 0 0;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+
+  @media print{
+    header,footer,.cta,.summary,nav{display:none}
+    body{background:#fff}
+    main{padding:0}
+  }
+</style></head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../"><span class="dot"></span>GroomDay</a>
+    <nav>
+      <a href="./">应用介绍</a>
+      <a href="support.html">支持</a>
+      <a href="../privacy.html#zh">隐私</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <span class="eyebrow">一个人开店的宠物美容师</span>
+  <h1>一整天的预约，都在同一页</h1>
+  <p class="lede">纸本日程本、手机日历、记事本——预约散在三个地方，最后漏掉的是客人。GroomDay 只留下一个人开店真正需要的东西：不用注册、不上传云端、没有订阅。</p>
+
+  <div class="summary">
+    <div><b>注册</b><span>不用——装好就能用</span></div>
+    <div><b>付费</b><span>一次买断，不是订阅</span></div>
+    <div><b>照片</b><span>只留在这台设备上</span></div>
+    <div><b>界面</b><span>简体中文原生</span></div>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/app/id6827575268">在 App Store 下载</a>
+    <a class="btn ghost" href="support.html">常见问题</a>
+  </div>
+
+  <h2>里面有什么</h2>
+
+  <h3>一天的日程</h3>
+  <p>当天的预约按时间排在一个画面里，一格 30 分钟。点空格就能排进一笔，营业时间以外的时段自动淡掉。两只狗的时间段重叠时，画面会分成两栏并排——所以「正在吹毛的这只」和「等一下要进来的下一只」同时看得见，不用在脑子里记。</p>
+
+  <h3>客户卡</h3>
+  <p>品种、生日、上次到店、到目前的累计消费，收在同一张卡上。同一户人家带好几只狗来，客户只有一个，狗一只一只列在下面，电话与地址不用重复填。</p>
+
+  <h3>疫苗期限</h3>
+  <p>每只狗记下接种日与到期日，快到期的会先在名单上跳出来。「请问狂犬疫苗打了吗？」这句话，不用每个月重打一次。</p>
+
+  <h3>前后照片</h3>
+  <p>每次到店各留一张美容前、一张美容后。全屏左右对比，双指可以放大看毛流与收边。照片不会上传，只留在这台设备里。</p>
+
+  <h3>价目表与营收</h3>
+  <p>服务项目的价格先设好，排预约时不用每次重问。当天合计与每周营收一起算出来，月底不用再翻一遍纸本。</p>
+
+  <h3>到店备注</h3>
+  <p>每次服务完写下的备注，会跟着那一天的记录走——日期、金额、那天怎么剪的排在一起，不必再点开找。今天的预约卡上也会带出这只狗上一次的备注与日期，标着「上次备注」：狗已经在台上，三次之前交代的事还在眼前。</p>
+
+  <h3>备份与换机</h3>
+  <p>整本日程导出成一个文件，换新手机时用同一个文件还原回去，照片也一起。还原之前，GroomDay 会先把手机上现在这本存成一份副本，按错了还回得去；删掉一位客户之前，也会自动存一份，记录和照片都还找得回来。</p>
+
+  <div class="note">
+    <p><b>关于数据：</b>没有账号、没有服务器、没有云端同步，也没有广告 SDK。你的客户名单与照片不会离开这台设备——代价是换机要靠自己导出的备份文件，所以「设置 → 备份到文件」值得每周按一次。</p>
+  </div>
+
+  <h2>价格</h2>
+  <p>免费版最多存 8 位客户，可以一直用。Pro 是<b>一次买断</b>，解锁不限量客户、CSV 导出与每周营收报表，没有订阅、不会自动扣款。美区定价 US$2.99，各国金额以 App Store 显示为准。</p>
+
+  <h2>常见问题</h2>
+
+  <details>
+    <summary>客人也要装这个 App 吗？</summary>
+    <p>不用。客人什么都不必装，也没有账号或登录。提醒短信是你在 App 里生成文字、自己用短信发出去，内容由你决定。</p>
+  </details>
+
+  <details>
+    <summary>数据存在哪里？</summary>
+    <p>存在这台设备的 App 私有空间里，不会上传到任何服务器。换机时用导出的备份文件自己搬过去。</p>
+  </details>
+
+  <details>
+    <summary>是订阅制吗？</summary>
+    <p>不是。Pro 付一次就一直是 Pro，没有月费、没有自动续订。</p>
+  </details>
+
+  <details>
+    <summary>两个人一起看店，可以共用吗？</summary>
+    <p>目前不支持共用。GroomDay 的设计前提是一个人、一台设备一本账；两个人各自用自己的手机，就是两本账。</p>
+  </details>
+
+  <div class="cta">
+    <a class="btn" href="https://apps.apple.com/app/id6827575268">在 App Store 看 GroomDay</a>
+    <a class="btn ghost" href="../grooming-price-calculator.html">先看定价怎么算</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    GroomDay — 一个人开店的宠物美容师，一整天的日程本 ·
+    <a href="../">English</a> ·
+    <a href="../ja/">日本語</a> ·
+    <a href="../ko/">한국어</a> ·
+    <a href="../de/">Deutsch</a> ·
+    <a href="../es/">Español</a> ·
+    <a href="../it/">Italiano</a> ·
+    <a href="../pt/">Português</a> ·
+    <a href="../zh-Hant/">繁體中文</a> ·
+    <a href="support.html">支持</a> ·
+    <a href="../privacy.html#zh">隐私</a>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "GroomDay",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "zh-Hans",
+      "url": "https://apps.apple.com/app/id6827575268",
+      "description": "给一个人开店的宠物美容师用的日程本。一天的预约、客户卡、疫苗到期日、前后照片、营收统计、整本备份。",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "客人也要装这个 App 吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不用。客人什么都不必装，也没有账号或登录。" }
+        },
+        {
+          "@type": "Question",
+          "name": "数据存在哪里？",
+          "acceptedAnswer": { "@type": "Answer", "text": "存在这台设备的 App 私有空间里，不会上传到任何服务器。换机时用导出的备份文件自己搬过去。" }
+        },
+        {
+          "@type": "Question",
+          "name": "是订阅制吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不是。Pro 付一次就一直是 Pro，没有月费、没有自动续订。" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "GroomDay", "item": "https://itzhaolei.github.io/groomday-site/" },
+        { "@type": "ListItem", "position": 2, "name": "简体中文", "item": "https://itzhaolei.github.io/groomday-site/zh/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
