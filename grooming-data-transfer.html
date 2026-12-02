@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="apple-itunes-app" content="app-id=6827575268">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving a grooming daybook and photos to a new iPhone — GroomDay</title>
+<meta name="description" content="How a one-chair grooming studio moves clients, appointments, the price list and before/after photos to a new iPhone. The backup-file procedure, plus an honest account of what lands in the file on each version.">
+<link rel="canonical" href="https://itzhaolei.github.io/groomday-site/grooming-data-transfer.html">
+<link rel="alternate" hreflang="en" href="https://itzhaolei.github.io/groomday-site/grooming-data-transfer.html">
+<link rel="alternate" hreflang="ja" href="https://itzhaolei.github.io/groomday-site/ja/grooming-data-transfer.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://itzhaolei.github.io/groomday-site/zh-Hant/grooming-data-transfer.html">
+<link rel="alternate" hreflang="x-default" href="https://itzhaolei.github.io/groomday-site/grooming-data-transfer.html">
+<meta name="theme-color" content="#FBFBF8">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GroomDay">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Moving a grooming daybook and photos to a new iPhone">
+<meta property="og:description" content="Clients, appointments, price list, before/after photos — what travels in the backup file, and what the restore screen replaces.">
+<meta property="og:url" content="https://itzhaolei.github.io/groomday-site/grooming-data-transfer.html">
+<meta property="og:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="apple-touch-icon" href="img/1-day-iphone.png">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#FBFBF8;
+    --card:#FFFFFF;
+    --ink:#16161A;
+    --muted:#67676F;
+    --line:#E6E6E0;
+    --accent:#1F6B57;
+    --accent-soft:#E9F1EE;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font:16.5px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px;width:100%}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,248,.94);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav{display:flex;gap:20px;font-size:14.5px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  @media (max-width:700px){ nav{display:none} }
+
+  main{padding:48px 0 72px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.7rem,4.2vw,2.5rem);line-height:1.25;letter-spacing:-.02em;margin:0 0 16px}
+  .lede{color:var(--muted);font-size:1.04rem;margin:0 0 24px;max-width:40em}
+  h2{font-size:1.28rem;letter-spacing:-.01em;margin:44px 0 12px;padding-top:6px}
+  h3{font-size:1.02rem;margin:24px 0 8px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:8px}
+  code{background:#F1F1EC;padding:1px 6px;border-radius:6px;font-size:14.5px}
+  .note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:24px 0;font-size:15px;color:var(--muted)}
+  .note b{color:var(--ink)}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:8px 0 6px}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:#fff;text-decoration:none;padding:12px 20px;border-radius:11px;font-weight:600;font-size:15.5px;border:0;cursor:pointer;font-family:inherit}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .fineprint{font-size:13.5px;color:var(--muted);margin-top:10px}
+
+  table.checks{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px}
+  table.checks th,table.checks td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+  table.checks th{font-size:12.5px;color:var(--muted);font-weight:600}
+  table.checks td.yes{color:var(--accent);font-weight:600;white-space:nowrap}
+  table.checks td.no{color:#8A5A2B}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13.5px;color:var(--muted)}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><span class="dot"></span>GroomDay</a>
+    <nav>
+      <a href="./">The app</a>
+      <a href="grooming-data-transfer.html">New phone</a>
+      <a href="grooming-day-sheet.html">Free day sheet</a>
+      <a href="grooming-price-calculator.html">Price calculator</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <span class="eyebrow">New phone guide</span>
+  <h1>Moving the daybook and the photos to a new iPhone</h1>
+  <p class="lede">For a one-chair studio, the frightening part of a new phone is not the phone — it is whether the daybook comes with it. GroomDay writes clients, appointments, the price list and settings into a single file you keep, and the new phone reads it back. This page is the procedure, and an honest account of <b>what lands inside the file on each version</b>.</p>
+
+  <h2>What actually travels</h2>
+  <table class="checks">
+    <thead>
+      <tr><th>Data</th><th>Inside the backup file</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Clients (owner name, dog name, breed, phone, notes, vaccine dates)</td><td class="yes">Included</td></tr>
+      <tr><td>Appointments (date, time, service, price, status)</td><td class="yes">Included</td></tr>
+      <tr><td>Price list (service name, duration, price)</td><td class="yes">Included</td></tr>
+      <tr><td>Settings (currency, week start, reminders)</td><td class="yes">Included</td></tr>
+      <tr><td>Before &amp; after photos</td><td class="no">Included from 1.4 onwards · file names only on 1.3 and earlier</td></tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <b>If you are on 1.3 or earlier.</b> The backup file does not carry the images themselves, only the names of the photo files. After the move, opening a visit shows <b>Photo missing</b> where the picture should be — the pictures stayed on the old phone. <b>From 1.4 onwards</b> the photos travel inside the same file, so this limit no longer applies.
+  </div>
+
+  <h2>The move, old phone to new</h2>
+  <ol>
+    <li><b>Save the file on the old phone.</b> Settings → <b>Save a backup file</b>. It lands in the GroomDay folder in the Files app, named like <code>groomday-backup-20261125-1600.gdbak</code>. On versions that carry photos, the file grows by roughly a few MB per photo.</li>
+    <li><b>Carry it across.</b> AirDrop, iCloud Drive, an email attachment or a cable all work. Leaving it in <i>On My iPhone</i> makes it easier to pick in step 4.</li>
+    <li><b>Install GroomDay on the new phone.</b> Download it again from the App Store with the same Apple ID. The one-time Pro unlock returns at no extra charge; if the app does not notice, Settings → <b>Restore purchase</b>.</li>
+    <li><b>Restore.</b> Settings → <b>Restore from a backup</b>, then pick the file you carried over. This replaces what is on the phone, so it asks once: <b>Replace this daybook?</b></li>
+    <li><b>Check three numbers.</b> The client count, the next few appointments, and one price from the price list — the same as on the old phone. From 1.4, open a before &amp; after photo as well.</li>
+  </ol>
+
+  <h2>Before you tap Replace</h2>
+  <p>A restore replaces the data already on the new phone. Coming from an empty app that is harmless; but if you have <b>already typed in a few appointments</b> and then restore a different file, those few are gone.</p>
+  <p><b>From 1.4 onwards</b> the app writes one safety copy of the current daybook before it replaces anything. It appears in the same <b>Restore from a backup</b> list, <b>titled by the moment it was taken</b>, with the line <b>Auto-saved before a change</b> underneath. Picking that row puts things back. Only the latest safety copy is kept.</p>
+  <div class="note">
+    <b>1.3 and earlier have no safety copy.</b> Before restoring, save the current daybook yourself as well. Extra files cost nothing.
+  </div>
+
+  <h2>Questions that come up</h2>
+  <h3>Will an iCloud phone backup bring the app's data back?</h3>
+  <p>Restoring the whole iPhone from a device backup normally brings the app's data with it. The photos, however, live in the app's own storage, so a setup that moves pictures around by hand (or skips them) can end up with gaps. The reliable route is the one on this page: <b>make the app's own backup file and carry it across</b>.</p>
+
+  <h3>How large is the file?</h3>
+  <p>Clients and appointments alone are a few hundred KB. Versions that carry photos add a few MB per photo, so a library past 500 photos takes a little while to write. Do not close the app while it is saving.</p>
+
+  <h3>Do the reminder texts my clients receive travel too?</h3>
+  <p>The date, service and price of each appointment travel. The reminder wording is assembled from the appointment each time it is shared, so there is nothing to migrate and nothing to break.</p>
+
+  <h3>Can I trade in the old phone?</h3>
+  <p>Only after you have opened clients, appointments and photos on the new phone. Wiping first takes the daybook — and the safety copy — with it.</p>
+
+  <h2>If the app is not installed yet</h2>
+  <div class="btn-row">
+    <a class="btn" href="https://apps.apple.com/us/app/id6827575268">View on the App Store</a>
+    <a class="btn ghost" href="grooming-day-sheet.html">Try the paper day sheet first</a>
+  </div>
+  <p class="fineprint">One-time purchase, no subscription. The free tier covers up to 8 clients with appointments, notes, before &amp; after photos and the weekly takings. No account to create; the data stays on the phone.</p>
+
+  <h2>Related</h2>
+  <ul>
+    <li><a href="dog-grooming-before-after-photos.html">Before &amp; after photos: two frames, one pair</a></li>
+    <li><a href="grooming-day-sheet.html">One day on one sheet: the free printable day sheet</a></li>
+    <li><a href="grooming-price-calculator.html">Grooming price calculator (time × rate)</a></li>
+    <li><a href="support.html">Support and frequently asked questions</a></li>
+  </ul>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>GroomDay — the daybook for a one-chair grooming studio. <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="./">English home</a> · <a href="ja/grooming-data-transfer.html">日本語</a> · <a href="zh-Hant/grooming-data-transfer.html">繁體中文</a></p>
+  </div>
+</footer>
+</body>
+</html>
