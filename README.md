@@ -12,7 +12,8 @@ Plain HTML, no build step, served by GitHub Pages from this repository's `main` 
 ## The guides
 
 Each one answers a single question a solo groomer actually asks, and each is linked
-from the home page. No affiliate links, nothing paid for placement.
+from a home page (the Japanese template from the Japanese one). No affiliate links,
+nothing paid for placement.
 
 | Page | What it covers |
 |---|---|
