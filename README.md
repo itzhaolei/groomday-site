@@ -22,6 +22,7 @@ nothing paid for placement.
 | [Before and after photos](https://itzhaolei.github.io/groomday-site/dog-grooming-before-after-photos.html) | A 60-second routine for shooting and filing a before/after pair per dog |
 | [Printable appointment book](https://itzhaolei.github.io/groomday-site/grooming-day-sheet.html) | A free weekly day sheet that still works when two grooms overlap |
 | [Price calculator](https://itzhaolei.github.io/groomday-site/grooming-price-calculator.html) | What to charge by size, coat and service instead of guessing |
+| [Grooming time by breed](https://itzhaolei.github.io/groomday-site/grooming-time-by-breed.html) | 37 breeds, the minutes a full groom takes, the price those minutes turn into, and how often the coat needs doing again |
 | [7-day day book setup](https://itzhaolei.github.io/groomday-site/7-day-daybook-setup.html) | A free step-by-step plan for moving a paper diary into a day book over one week |
 | [Moving to a new iPhone](https://itzhaolei.github.io/groomday-site/grooming-data-transfer.html) | What survives a phone upgrade — the daybook and the photos — and how to check before you wipe the old one |
 | [トリミングカルテ (Japanese)](https://itzhaolei.github.io/groomday-site/ja/grooming-record-card.html) | Free A4 printable grooming record card template |

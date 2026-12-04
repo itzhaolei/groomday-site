@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="apple-itunes-app" content="app-id=6827575268">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How long a full groom takes, by breed — 37 breeds, with rebook intervals</title>
+<meta name="description" content="How many minutes a full groom takes for 37 common breeds — Yorkie, Shih Tzu, Toy Poodle, Golden Retriever, Newfoundland — with a starting price and how often the coat needs doing again. Estimates, and where each number comes from.">
+<link rel="canonical" href="https://itzhaolei.github.io/groomday-site/grooming-time-by-breed.html">
+<link rel="alternate" hreflang="en" href="https://itzhaolei.github.io/groomday-site/grooming-time-by-breed.html">
+<link rel="alternate" hreflang="x-default" href="https://itzhaolei.github.io/groomday-site/grooming-time-by-breed.html">
+<meta name="theme-color" content="#FBFBF8">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GroomDay">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How long a full groom takes, by breed">
+<meta property="og:description" content="37 breeds, the minutes a full groom takes, a starting price and the rebook interval — and why the number moves.">
+<meta property="og:url" content="https://itzhaolei.github.io/groomday-site/grooming-time-by-breed.html">
+<meta property="og:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="apple-touch-icon" href="img/1-day-iphone.png">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#FBFBF8;
+    --card:#FFFFFF;
+    --ink:#16161A;
+    --muted:#67676F;
+    --line:#E6E6E0;
+    --accent:#1F6B57;
+    --accent-soft:#E9F1EE;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font:16.5px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px;width:100%}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,248,.94);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav{display:flex;gap:20px;font-size:14.5px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  @media (max-width:700px){ nav{display:none} }
+
+  main{padding:48px 0 72px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.7rem,4.2vw,2.5rem);line-height:1.25;letter-spacing:-.02em;margin:0 0 16px}
+  .lede{color:var(--muted);font-size:1.04rem;margin:0 0 24px;max-width:40em}
+  h2{font-size:1.28rem;letter-spacing:-.01em;margin:44px 0 12px;padding-top:6px}
+  h3{font-size:1.02rem;margin:24px 0 8px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:8px}
+  code{background:#F1F1EC;padding:1px 6px;border-radius:6px;font-size:14.5px}
+  .note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:24px 0;font-size:15px;color:var(--muted)}
+  .note b{color:var(--ink)}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:8px 0 6px}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:#fff;text-decoration:none;padding:12px 20px;border-radius:11px;font-weight:600;font-size:15.5px;border:0;cursor:pointer;font-family:inherit}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .fineprint{font-size:13.5px;color:var(--muted);margin-top:10px}
+
+  table.breeds{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px}
+  table.breeds th,table.breeds td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+  table.breeds thead th{font-size:12.5px;color:var(--muted);font-weight:600;position:sticky;top:64px;background:var(--paper);box-shadow:inset 0 -1px 0 var(--line)}
+  table.breeds td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+  table.breeds td:first-child{padding-left:0}
+  table.breeds tr:hover td{background:#F6F6F2}
+  .tag{display:inline-block;font-size:11.5px;letter-spacing:.02em;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+  @media (max-width:560px){ table.breeds{font-size:14px} table.breeds thead th{position:static;box-shadow:none} }
+
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13.5px;color:var(--muted)}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><span class="dot"></span>GroomDay</a>
+    <nav>
+      <a href="./">The app</a>
+      <a href="grooming-price-calculator.html">Price calculator</a>
+      <a href="grooming-day-sheet.html">Free day sheet</a>
+      <a href="grooming-time-by-breed.html">By breed</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <span class="eyebrow">Breed cheatsheet</span>
+  <h1>How long a full groom takes, by breed</h1>
+  <p class="lede">A Yorkie is not a Newfoundland, and the invoice knows it. The difference is mostly <b>minutes</b>: minutes on the table, minutes with the dryer, minutes with scissors. This page lists the starting durations GroomDay carries for 37 breeds, the price those minutes turn into, and how often the coat has to be done again — plus an honest account of where the numbers come from and where they stop being true.</p>
+
+  <div class="note">
+    <b>How to read it.</b> <b>Full groom</b> is one bath, dry, clip or scissor finish and nails — not a bath-and-tidy. <b>Starting price</b> is USD for a one-chair studio and moves with your city, your rate and the coat in front of you. <b>Rebook</b> is the interval the breed's coat usually needs, not a rule. <b>Double coat</b> marks the breeds where drying and deshedding are a stage of their own, not a step in passing.
+  </div>
+
+  <h2>The table</h2>
+  <table class="breeds">
+    <thead>
+      <tr><th>Breed</th><th class="num">Full groom</th><th class="num">Starting price</th><th class="num">Rebook</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Australian Shepherd <span class="tag">double coat</span></td><td class="num">105 min</td><td class="num">$88</td><td class="num">6 wks</td></tr>
+      <tr><td>Beagle</td><td class="num">45 min</td><td class="num">$45</td><td class="num">8 wks</td></tr>
+      <tr><td>Bernese Mountain Dog <span class="tag">double coat</span></td><td class="num">135 min</td><td class="num">$110</td><td class="num">6 wks</td></tr>
+      <tr><td>Bichon Frise</td><td class="num">90 min</td><td class="num">$78</td><td class="num">4 wks</td></tr>
+      <tr><td>Border Collie <span class="tag">double coat</span></td><td class="num">75 min</td><td class="num">$70</td><td class="num">6 wks</td></tr>
+      <tr><td>Cavalier King Charles</td><td class="num">75 min</td><td class="num">$65</td><td class="num">6 wks</td></tr>
+      <tr><td>Cavapoo</td><td class="num">120 min</td><td class="num">$95</td><td class="num">4 wks</td></tr>
+      <tr><td>Chihuahua (long coat)</td><td class="num">55 min</td><td class="num">$55</td><td class="num">6 wks</td></tr>
+      <tr><td>Chihuahua (smooth)</td><td class="num">45 min</td><td class="num">$45</td><td class="num">8 wks</td></tr>
+      <tr><td>Cockapoo</td><td class="num">120 min</td><td class="num">$95</td><td class="num">4 wks</td></tr>
+      <tr><td>Cocker Spaniel</td><td class="num">105 min</td><td class="num">$82</td><td class="num">6 wks</td></tr>
+      <tr><td>French Bulldog</td><td class="num">60 min</td><td class="num">$50</td><td class="num">8 wks</td></tr>
+      <tr><td>German Shepherd <span class="tag">double coat</span></td><td class="num">105 min</td><td class="num">$82</td><td class="num">6 wks</td></tr>
+      <tr><td>Golden Retriever <span class="tag">double coat</span></td><td class="num">105 min</td><td class="num">$95</td><td class="num">6 wks</td></tr>
+      <tr><td>Goldendoodle</td><td class="num">150 min</td><td class="num">$118</td><td class="num">4 wks</td></tr>
+      <tr><td>Great Dane</td><td class="num">60 min</td><td class="num">$72</td><td class="num">8 wks</td></tr>
+      <tr><td>Great Pyrenees <span class="tag">double coat</span></td><td class="num">150 min</td><td class="num">$135</td><td class="num">6 wks</td></tr>
+      <tr><td>Havanese</td><td class="num">75 min</td><td class="num">$72</td><td class="num">6 wks</td></tr>
+      <tr><td>Labradoodle</td><td class="num">120 min</td><td class="num">$102</td><td class="num">4 wks</td></tr>
+      <tr><td>Labrador Retriever <span class="tag">double coat</span></td><td class="num">75 min</td><td class="num">$75</td><td class="num">6 wks</td></tr>
+      <tr><td>Maltese</td><td class="num">75 min</td><td class="num">$68</td><td class="num">6 wks</td></tr>
+      <tr><td>Maltipoo</td><td class="num">105 min</td><td class="num">$88</td><td class="num">4 wks</td></tr>
+      <tr><td>Mini Goldendoodle</td><td class="num">135 min</td><td class="num">$110</td><td class="num">4 wks</td></tr>
+      <tr><td>Miniature Poodle</td><td class="num">90 min</td><td class="num">$82</td><td class="num">4 wks</td></tr>
+      <tr><td>Miniature Schnauzer</td><td class="num">75 min</td><td class="num">$70</td><td class="num">6 wks</td></tr>
+      <tr><td>Mixed breed</td><td class="num">90 min</td><td class="num">$75</td><td class="num">6 wks</td></tr>
+      <tr><td>Newfoundland <span class="tag">double coat</span></td><td class="num">150 min</td><td class="num">$150</td><td class="num">6 wks</td></tr>
+      <tr><td>Old English Sheepdog <span class="tag">double coat</span></td><td class="num">150 min</td><td class="num">$125</td><td class="num">4 wks</td></tr>
+      <tr><td>Pomeranian <span class="tag">double coat</span></td><td class="num">75 min</td><td class="num">$65</td><td class="num">6 wks</td></tr>
+      <tr><td>Pug</td><td class="num">45 min</td><td class="num">$45</td><td class="num">8 wks</td></tr>
+      <tr><td>Saint Bernard <span class="tag">double coat</span></td><td class="num">135 min</td><td class="num">$125</td><td class="num">6 wks</td></tr>
+      <tr><td>Shetland Sheepdog <span class="tag">double coat</span></td><td class="num">90 min</td><td class="num">$75</td><td class="num">6 wks</td></tr>
+      <tr><td>Shih Tzu</td><td class="num">90 min</td><td class="num">$72</td><td class="num">6 wks</td></tr>
+      <tr><td>Siberian Husky <span class="tag">double coat</span></td><td class="num">105 min</td><td class="num">$88</td><td class="num">6 wks</td></tr>
+      <tr><td>Standard Poodle</td><td class="num">150 min</td><td class="num">$120</td><td class="num">4 wks</td></tr>
+      <tr><td>Toy Poodle</td><td class="num">75 min</td><td class="num">$72</td><td class="num">4 wks</td></tr>
+      <tr><td>Yorkshire Terrier</td><td class="num">75 min</td><td class="num">$65</td><td class="num">6 wks</td></tr>
+    </tbody>
+  </table>
+  <p class="fineprint">37 breeds, 45 to 150 minutes. The median sits near 90 — one and a half hours of hands-on time for the dog in the middle of the list.</p>
+
+  <h2>Why the table is a floor, not a quote</h2>
+  <p>Every number above assumes a dog that arrives in <b>maintained</b> coat, stands reasonably still, and gets the finish shown in the photo you took last time. Five things move it, in roughly this order of impact:</p>
+  <ol>
+    <li><b>Coat condition.</b> Four weeks of growth on a Shih Tzu is a different job from eight. Matting is worse than length: a matted coat cannot be brushed out without hurting the dog, so it is clipped short — which takes minutes but changes what the client gets, and has to be said out loud before the clipper starts.</li>
+    <li><b>Size and handling.</b> A Great Dane is 60 minutes of grooming and 20 minutes of lifting, turning and keeping a very large dog comfortable on a table that was not built for it.</li>
+    <li><b>Temperament and history.</b> A dog that has been groomed every six weeks since puppyhood is faster than the same breed meeting a dryer for the first time. First visits on an adult dog routinely run 30% over the table.</li>
+    <li><b>Finish.</b> A 10-blade all-over clip and a hand-scissored teddy head are the same breed and 40 different minutes. If the client sends a photo, price the photo, not the breed.</li>
+    <li><b>Drying.</b> Double-coated breeds hold water. A husky's undercoat can take as long to dry as the rest of the groom takes to finish, and skipping it is how a groom ends with a dog that smells of wet wool two hours later.</li>
+  </ol>
+
+  <h2>Matting is a price decision, not a time decision</h2>
+  <p>Dematted coats cost time, and dematting costs the dog something too. The workable policy for a one-chair studio is to decide at the door: if the coat cannot be combed through in <b>five minutes</b> with a greyhound comb, it is a clip-down, quoted as a clip-down, with the reason explained before anything is plugged in. Charge for the extra time — 20 to 40 minutes on a small breed — and photograph the coat before you start. The photo is what ends the argument three weeks later.</p>
+
+  <h2>From minutes to a price</h2>
+  <p>The arithmetic is unglamorous: <b>hourly rate × hours + product + a share of the fixed costs</b>. At $65 an hour, a 90-minute Shih Tzu is $97.50 before product; at $45 an hour it is $67.50. That gap is why two groomers in the same town quote the same breed 40% apart and both are right.</p>
+  <p>What goes wrong is quoting the table instead of the hour: a studio that charges $60 for every small breed loses money on the doodles and subsidises them with the pugs. The <a href="grooming-price-calculator.html">price calculator</a> does this the other way round — start from what the week has to earn, then read back what each slot must be worth.</p>
+
+  <h2>Where these numbers come from</h2>
+  <p>The durations and prices are <b>starting points</b> assembled from published breed grooming-time and price ranges, then rounded to numbers a person would actually say out loud. They are defaults, not measurements of your salon: the same breed in Osaka, São Paulo and Ohio is three different jobs at three different rates.</p>
+  <p>Two things follow, and both are deliberate. First, the app labels every one of these figures as an <b>estimate</b> — a starting point you edit, never a price it decides for you. Second, your edit wins and is remembered <b>per breed</b>, so the third Toy Poodle of the month costs what the second one did.</p>
+
+  <h2>How GroomDay uses the table</h2>
+  <p>The breed is stored on the <b>client</b>, not on the appointment. From there it does three things, and none of them silently changes an invoice:</p>
+  <ol>
+    <li><b>It suggests.</b> When you book a new appointment for a client whose breed is on file, the editor shows <code>Suggested: 75 min · $65</code> next to the duration. One tap adopts both the duration and the price; ignore it and nothing moves. It only appears when the breed's time differs from the duration already entered by 15 minutes or more, so it does not nag on every booking.</li>
+    <li><b>It seeds the rebook interval.</b> Adding a client copies the breed's interval — six weeks for a Shih Tzu, four for a Poodle — into that client's record. After that the interval belongs to the <b>client</b>: a dog that comes every five weeks keeps five weeks, whatever the table says. The next-visit date is counted from the last visit plus that interval.</li>
+    <li><b>It carries the double-coat flag.</b> The breeds marked above arrive with the double-coat flag already set, which is the flag that puts deshedding into the job description instead of leaving it as an assumption.</li>
+  </ol>
+  <p>Prices follow the phone's currency, not the dollar column above: the same Toy Poodle reads <b>$72</b> in the US, <b>¥7,000</b> in Japan and <b>₩68,000</b> in Korea, scaled from your own price list so the estimate lands in the range a salon in that country actually charges.</p>
+  <p>Nothing here needs an account. The breed, the intervals and the price list live in the app's own file on the phone, travel inside the backup file when the phone is replaced, and export to CSV with the <b>English</b> breed name so a spreadsheet stays readable whatever language the app is set to.</p>
+
+  <h2>If the app is not installed yet</h2>
+  <div class="btn-row">
+    <a class="btn" href="https://apps.apple.com/us/app/id6827575268">View on the App Store</a>
+    <a class="btn ghost" href="grooming-price-calculator.html">Work out your hourly rate first</a>
+  </div>
+  <p class="fineprint">One-time purchase, no subscription. The free tier covers up to 8 clients with appointments, notes, before &amp; after photos and the weekly takings. No account to create; the data stays on the phone.</p>
+
+  <h2>Related</h2>
+  <ul>
+    <li><a href="grooming-price-calculator.html">Grooming price calculator (time × rate)</a></li>
+    <li><a href="grooming-client-intake-form.html">Printable client intake form</a></li>
+    <li><a href="grooming-day-sheet.html">One day on one sheet: the free printable day sheet</a></li>
+    <li><a href="dog-grooming-before-after-photos.html">Before &amp; after photos: two frames, one pair</a></li>
+    <li><a href="support.html">Support and frequently asked questions</a></li>
+  </ul>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>GroomDay — the daybook for a one-chair grooming studio. <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="./">English home</a></p>
+  </div>
+</footer>
+</body>
+</html>
