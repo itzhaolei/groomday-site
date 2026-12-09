@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="apple-itunes-app" content="app-id=6827575268">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор стоимости груминга — сколько брать за стрижку собаки</title>
+<meta name="description" content="Бесплатный калькулятор цены груминга для мастера, который работает один. Порода по размеру и шерсти, услуга и допуслуги дают реальный диапазон цены, часы на столе, ставку в час и выручку за неделю. Без регистрации, ничего не сохраняется.">
+<link rel="canonical" href="https://itzhaolei.github.io/groomday-site/ru/kalkulyator-stoimosti-gruminga.html">
+<link rel="alternate" hreflang="ru" href="https://itzhaolei.github.io/groomday-site/ru/kalkulyator-stoimosti-gruminga.html">
+<link rel="alternate" hreflang="en" href="https://itzhaolei.github.io/groomday-site/grooming-price-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://itzhaolei.github.io/groomday-site/grooming-price-calculator.html">
+<meta name="theme-color" content="#FBFBF8">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GroomDay">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Калькулятор стоимости груминга — цена по размеру, шерсти и услуге">
+<meta property="og:description" content="Диапазон цены, реальные часы на столе, ставка в час и выручка за неделю. Бесплатно, без регистрации.">
+<meta property="og:url" content="https://itzhaolei.github.io/groomday-site/ru/kalkulyator-stoimosti-gruminga.html">
+<meta property="og:image" content="https://itzhaolei.github.io/groomday-site/img/1-day-iphone.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="apple-touch-icon" href="../img/1-day-iphone.png">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#FBFBF8;
+    --card:#FFFFFF;
+    --ink:#16161A;
+    --muted:#67676F;
+    --line:#E6E6E0;
+    --accent:#1F6B57;
+    --accent-soft:#E9F1EE;
+    --warn:#8A4B12;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px;width:100%}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:rgba(251,251,248,.92);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav{display:flex;gap:22px;font-size:15px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  @media (max-width:640px){ nav{display:none} }
+
+  main{padding:48px 0 72px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.14;letter-spacing:-.025em;margin:0 0 14px}
+  .lede{color:var(--muted);font-size:1.05rem;margin:0 0 26px;max-width:44em}
+  h2{font-size:1.3rem;letter-spacing:-.015em;margin:44px 0 12px}
+  h3{font-size:1.02rem;margin:24px 0 8px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:7px}
+
+  /* ---------- калькулятор ---------- */
+  .calc{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start;margin:26px 0 10px}
+  .calc > .panel{min-width:0}
+  @media (max-width:820px){ .calc{grid-template-columns:1fr} }
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .panel h2{margin:0 0 4px;font-size:1.05rem;letter-spacing:-.01em}
+  .panel .sub{color:var(--muted);font-size:14px;margin:0 0 18px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  select,input[type=number]{width:100%;min-width:0;max-width:100%;font:inherit;font-size:15.5px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  select:focus,input:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+  .addons{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin-top:4px}
+  @media (max-width:520px){ .addons{grid-template-columns:1fr} }
+  .addons label{display:flex;align-items:center;gap:8px;font-size:14.5px;color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400;margin:0}
+  .addons input{width:16px;height:16px;accent-color:var(--accent)}
+
+  .result{position:sticky;top:84px}
+  .big{font-variant-numeric:tabular-nums;font-size:2.1rem;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:0}
+  .big span{font-size:1rem;font-weight:500;color:var(--muted);letter-spacing:0}
+  .rows{margin-top:16px;border-top:1px solid var(--line)}
+  .row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .row b{font-variant-numeric:tabular-nums;text-align:right}
+  .row .k{color:var(--muted)}
+  .hint{margin-top:14px;font-size:13.5px;color:var(--warn);background:#FDF6EE;border:1px solid #F3E3CE;border-radius:10px;padding:10px 12px}
+  .hint.ok{color:var(--accent);background:var(--accent-soft);border-color:#CFE2DA}
+
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0 6px}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:#fff;text-decoration:none;padding:12px 20px;border-radius:11px;font-weight:600;font-size:15.5px;border:0;cursor:pointer;font-family:inherit}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .fineprint{font-size:13.5px;color:var(--muted);margin-top:8px}
+
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 6px;border-radius:10px}
+  table.ref{width:100%;border-collapse:collapse;font-size:14.5px;margin:0;background:var(--card)}
+  @media (max-width:600px){ table.ref{font-size:13px} table.ref th,table.ref td{padding:7px 8px} }
+  table.ref th,table.ref td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  table.ref thead th{background:var(--accent-soft);font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);font-weight:600}
+  table.ref td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:24px 0;font-size:15.5px;color:var(--muted)}
+  .note b{color:var(--ink)}
+
+  .cta{background:var(--accent-soft);border:1px solid #CFE2DA;border-radius:var(--radius);padding:22px;margin:34px 0}
+  .cta h2{margin:0 0 6px}
+  .cta p{margin:0 0 14px;color:#33453F}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13.5px;color:var(--muted)}
+  footer a{color:var(--muted)}
+
+  /* ---------- печать: только прайс ---------- */
+  .print-only{display:none}
+  @media print{
+    @page{size:A4 portrait;margin:14mm}
+    body{background:#fff;font-size:11pt}
+    header,nav,footer,.no-print,.calc,.ref-wrap,p.lede,.eyebrow{display:none !important}
+    h1{font-size:16pt;margin:0 0 4px}
+    h2{font-size:12pt;margin:14pt 0 4pt}
+    .print-only{display:block !important}
+    .table-scroll{overflow:visible}
+    table.ref{font-size:9.5pt}
+    table.ref th,table.ref td{padding:5px 6px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><span class="dot"></span>GroomDay</a>
+    <nav>
+      <a href="./">Приложение</a>
+      <a href="kalkulyator-stoimosti-gruminga.html">Калькулятор цены</a>
+      <a href="support.html">Поддержка</a>
+      <a href="../privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <span class="eyebrow">Бесплатно · без регистрации · ничего не сохраняется</span>
+    <h1>Сколько брать за эту стрижку?</h1>
+    <p class="lede">Выберите размер собаки, тип шерсти и услугу — калькулятор даст три числа, которых обычно нет в готовых прайсах: реальный диапазон цены, <b>часы, которые работа действительно занимает</b>, и <b>ставку в час</b>, которая из этого следует. Именно последнее число отвечает на вопрос, выгоден ли полный день.</p>
+
+    <div class="calc">
+      <div class="panel no-print">
+        <h2>Собака и работа</h2>
+        <p class="sub">Значения по умолчанию — средние по Москве и Санкт-Петербургу для салона с одним мастером. Последнее поле подставьте своё.</p>
+
+        <div class="field">
+          <label for="size">Размер</label>
+          <select id="size">
+            <option value="small">Мини — до 5 кг (йорк, чихуахуа, шпиц)</option>
+            <option value="medium" selected>Средняя — 5–15 кг (кокер, шнауцер, бигль)</option>
+            <option value="large">Крупная — 15–30 кг (лабрадор, хаски)</option>
+            <option value="giant">Гигант — от 30 кг (дог, ньюфаундленд)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="coat">Шерсть</label>
+          <select id="coat">
+            <option value="short">Короткая, гладкая — бигль, боксёр</option>
+            <option value="medium" selected>Средняя — кокер, шелти</option>
+            <option value="long">Длинная, шелковистая — ши-тцу, йорк</option>
+            <option value="double">Двойная, с подшёрстком — хаски, акита</option>
+            <option value="curly">Кудрявая — пудель, метисы-дудли</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="service">Услуга</label>
+          <select id="service">
+            <option value="full" selected>Комплексная стрижка — купание, стрижка, когти, уши</option>
+            <option value="tidy">Гигиеническая — морда, лапы, интимная зона</option>
+            <option value="bathbrush">Купание и сушка — без стрижки</option>
+            <option value="deshed">Вычёсывание линьки</option>
+            <option value="puppy">Первый визит щенка</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Допуслуги</label>
+          <div class="addons" id="addons"></div>
+        </div>
+
+        <div class="field">
+          <label for="target">Целевая ставка, ₽ в час</label>
+          <input type="number" id="target" value="1500" min="300" max="10000" step="100">
+        </div>
+
+        <div class="field">
+          <label for="capacity">Собак в неделю</label>
+          <input type="number" id="capacity" value="20" min="1" max="60" step="1">
+        </div>
+
+        <div class="btn-row">
+          <button class="btn" onclick="window.print()">Распечатать прайс</button>
+          <a class="btn ghost" href="./">Как это устроено в приложении</a>
+        </div>
+      </div>
+
+      <div class="panel result">
+        <h2>Ориентировочная цена</h2>
+        <p class="sub" id="jobLabel">Средняя шерсть · комплексная стрижка · средняя собака</p>
+        <p class="big" id="priceRange">3 000 – 4 500 ₽</p>
+        <p class="fineprint" id="perHour">≈ 2 500 ₽/ч при 1 ч 30 мин на столе</p>
+
+        <div class="rows">
+          <div class="row"><span class="k">Время на столе</span><b id="hours">1 ч 30 мин</b></div>
+          <div class="row"><span class="k">Допуслуги</span><b id="addonTotal">0 ₽</b></div>
+          <div class="row"><span class="k">Ставка в час (по середине)</span><b id="effective">2 500 ₽</b></div>
+          <div class="row"><span class="k">Полная неделя по этой цене</span><b id="week">75 000 ₽</b></div>
+          <div class="row"><span class="k">Месяц (4,33 недели)</span><b id="month">324 750 ₽</b></div>
+        </div>
+
+        <div class="hint ok" id="hint">Не ниже вашей цели 1 500 ₽/ч.</div>
+        <p class="fineprint">Это ориентир, а не оферта. Региональные цены на работу и аренду меняют результат на ±30%.</p>
+      </div>
+    </div>
+
+    <h2>Почему ставка в час важнее самой цены</h2>
+    <p>Два мастера берут за кокера одинаковые 3 500 ₽. Один тратит на собаку полтора часа — это 2 333 ₽ в час. Другой возится три часа с колтунами и сушкой — те же 3 500 ₽ превращаются в 1 167 ₽ в час, то есть меньше, чем стоит час аренды вместе с расходниками, водой и отоплением, не считая пустого места в графике, которое вы не смогли занять.</p>
+    <p>Решение не всегда в том, чтобы поднять цену. Чаще — <b>считать по времени, которое собака занимает</b>, а не по названию породы в трубке, и записывать это время в момент записи, чтобы день можно было спланировать вокруг него.</p>
+
+    <h3>Четыре числа за любой ценой</h3>
+    <ol>
+      <li><b>Время</b> — настоящее, вместе с сушкой. Купание хаски — это в основном сушка, и именно её все недооценивают.</li>
+      <li><b>Расходники</b> — шампунь, кондиционер, вата, ножи, заточка. Обычно 200–400 ₽ на собаку; больше при лечебных шампунях и вычёсывании.</li>
+      <li><b>Накладные на час</b> — аренда, страховка, свет, вода, программа, делённые на часы, которые вы реально стрижёте. Кабинет за 45 000 ₽ в месяц при 100 часах работы — это 450 ₽ в час ещё до первой собаки.</li>
+      <li><b>Ваша целевая ставка</b> — то, что нужно забрать домой. Всё вышеперечисленное — расходы; это единственная причина, по которой салон существует.</li>
+    </ol>
+    <p>Вместе: <b>цена = время × (целевая ставка + накладные на час) + расходники</b>. Кокер на 1,5 часа при цели 1 500 ₽, накладных 450 ₽ и расходниках 300 ₽ — это 1,5 × 1 950 + 300 = <b>3 225 ₽</b>. Если рынок не платит 3 225 ₽, ответ не в том, чтобы взять 2 500 ₽, — а в том, чтобы сократить работу (гигиеническая вместо комплексной) или занять освободившиеся часы тем, что платит лучше.</p>
+
+    <div class="ref-wrap">
+      <h2>Справочная таблица — ориентиры по Москве и Санкт-Петербургу</h2>
+      <p>Сверьте калькулятор с диапазонами ниже. Это опубликованные средние для частных кабинетов, а не правило: выездной груминг, салон в центре и кабинет в районе — три разных бизнеса.</p>
+      <div class="table-scroll">
+      <table class="ref">
+        <thead>
+          <tr><th>Услуга</th><th>Мини</th><th>Средняя</th><th>Крупная</th><th>Гигант</th><th>Обычное время</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Купание и сушка</td><td class="n">1 200–1 800 ₽</td><td class="n">1 600–2 400 ₽</td><td class="n">2 200–3 000 ₽</td><td class="n">2 800–3 800 ₽</td><td class="n">0,75–1,5 ч</td></tr>
+          <tr><td>Гигиеническая стрижка</td><td class="n">1 400–2 000 ₽</td><td class="n">1 800–2 600 ₽</td><td class="n">2 400–3 300 ₽</td><td class="n">3 000–4 200 ₽</td><td class="n">1–2 ч</td></tr>
+          <tr><td>Комплексная стрижка</td><td class="n">2 000–3 000 ₽</td><td class="n">3 000–4 500 ₽</td><td class="n">3 800–5 500 ₽</td><td class="n">5 000–7 500 ₽</td><td class="n">1–2,5 ч</td></tr>
+          <tr><td>Вычёсывание линьки</td><td class="n">1 800–2 600 ₽</td><td class="n">2 400–3 400 ₽</td><td class="n">3 000–4 500 ₽</td><td class="n">3 800–5 500 ₽</td><td class="n">1–3 ч</td></tr>
+          <tr><td>Первый визит щенка</td><td class="n">1 200–1 800 ₽</td><td class="n">1 600–2 400 ₽</td><td class="n">2 200–3 000 ₽</td><td class="n">—</td><td class="n">0,75–1,5 ч</td></tr>
+          <tr><td>Только когти</td><td class="n">300–500 ₽</td><td class="n">300–500 ₽</td><td class="n">400–600 ₽</td><td class="n">500–700 ₽</td><td class="n">0,2 ч</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="fineprint">Сводка по открытым прайсам московских и петербургских кабинетов 2025–2026 годов. В регионах цены ниже на 20–35%; выезд на дом и салоны в центре — выше. Это отправная точка для спора, а не эталон для повторения.</p>
+    </div>
+
+    <h2>Пять решений по цене, которые можно принять сегодня</h2>
+    <ul>
+      <li><b>Берите за колтуны, а не «за породу».</b> Разбор колтунов — это квалифицированная, медленная и неприятная для собаки работа. Отдельная строка «за каждые 15 минут» воспринимается владельцем спокойнее, чем непонятная надбавка.</li>
+      <li><b>Считайте когти отдельно.</b> Это самые маржинальные пять минут в кабинете и самый простой способ превратить забежавшего «только коготки» в клиента.</li>
+      <li><b>По телефону — диапазон, у двери — точная цена.</b> Диапазон защищает вас от собаки, которую описали неточно; фиксированная цена перекладывает этот риск на вас.</li>
+      <li><b>Берите предоплату с новых клиентов.</b> Одна пропущенная суббота стоит дороже любой предоплаты — предоплата существует, чтобы пропуска не было.</li>
+      <li><b>Поднимайте цену только для новых клиентов.</b> Постоянные остаются на своей ставке, новые записи идут по новой. Ни один счёт не меняется без разговора.</li>
+    </ul>
+
+    <div class="cta">
+      <h2>Цена — простая часть. Сложная — день.</h2>
+      <p>GroomDay — это журнал записей для кабинета с одним мастером: весь день на одном экране, слоты по 30 минут, пересекающиеся собаки идут отдельными колонками, на каждую — карточка с заметками о шерсти и последней ценой. Скачивается бесплатно, без аккаунта, работает без интернета. Pro — около 299 ₽ один раз, без подписки.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://apps.apple.com/app/id6827575268?l=ru">Скачать в App Store</a>
+        <a class="btn ghost" href="./">Что умеет приложение</a>
+      </div>
+    </div>
+
+    <h2>Вопросы</h2>
+    <h3>Калькулятор бесплатный? Можно им пользоваться в салоне?</h3>
+    <p>Да. Без регистрации и почты, ничего не сохраняется и не отправляется — числа считаются в браузере и исчезают, когда вы закрываете вкладку. Прайс можно распечатать и повесить на стену или отдать новому мастеру.</p>
+
+    <h3>Почему тип шерсти так сильно меняет цену?</h3>
+    <p>Потому что меняет время. Гладкошёрстный бигль и хаски с подшёрстком весят одинаково, но это совершенно разная работа: одному нужно 45 минут купания и полотенца, другому — два часа выдува, после которого вся комната в шерсти. Шерсть умножает время, а время — это и есть себестоимость.</p>
+
+    <h3>Брать ли больше за дудлей и пуделей?</h3>
+    <p>Обычно да, и не из-за моды. Кудрявая шерсть держит воду, сбивается у кожи и требует аккуратной работы ножницами, которую нельзя ускорить. В калькуляторе кудрявая шерсть добавляет 30% к базе: для средней собаки комплексная стрижка из 3 000–4 500 ₽ превращается примерно в 3 900–5 850 ₽ и добавляет около 25 минут на столе.</p>
+
+    <h3>А если мой город не платит такие цены?</h3>
+    <p>Тогда ограничение не в цене, а в загрузке: увеличивайте число собак в день или смещайте набор услуг в сторону более маржинальных (когти, гигиенические стрижки, вычёсывание). И то и другое требует одного — знать в момент записи, сколько времени займёт собака. Ровно для этого и нужен журнал записей.</p>
+
+    <h3>Откуда взяты цифры?</h3>
+    <p>Из открытых прайсов московских и петербургских кабинетов за 2025–2026 годы, сверенных с диапазонами, которые мастера называют в профессиональных сообществах. Это средние для частной практики; выезд и центр дороже, регионы дешевле. Ничего не скопировано из прайса одной конкретной компании.</p>
+
+    <p class="print-only">Бесплатный калькулятор стоимости груминга от GroomDay — itzhaolei.github.io/groomday-site/ru/kalkulyator-stoimosti-gruminga.html</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    GroomDay — журнал записей для грумера, который работает один. ·
+    <a href="./">Приложение</a> ·
+    <a href="support.html">Поддержка</a> ·
+    <a href="../privacy.html">Конфиденциальность</a> ·
+    <a href="../grooming-price-calculator.html">English</a>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Калькулятор стоимости груминга",
+      "url": "https://itzhaolei.github.io/groomday-site/ru/kalkulyator-stoimosti-gruminga.html",
+      "inLanguage": "ru",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Требуется JavaScript",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+      "description": "Бесплатный калькулятор, который оценивает диапазон цены груминга по размеру собаки, типу шерсти, услуге и допуслугам, а также показывает время на столе и ставку в час.",
+      "isPartOf": { "@id": "https://itzhaolei.github.io/groomday-site/ru/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Калькулятор стоимости груминга бесплатный?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Да. Регистрация и почта не нужны: расчёт идёт в браузере, данные никуда не отправляются и не сохраняются." }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему тип шерсти так сильно меняет цену груминга?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Потому что он меняет время работы. Гладкая шерсть — это 45 минут купания и сушки, двойная с подшёрстком — два часа выдува, кудрявая требует аккуратной работы ножницами. Время и есть основная себестоимость груминга." }
+        },
+        {
+          "@type": "Question",
+          "name": "Как считается цена груминга?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Цена равна времени, умноженному на сумму целевой ставки и накладных расходов на час, плюс расходники. Стрижка на 1,5 часа при цели 1 500 ₽ в час, накладных 450 ₽ и расходниках 300 ₽ стоит около 3 225 ₽." }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли брать больше за дудлей и пуделей?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Обычно да. Кудрявая шерсть держит воду, сбивается у кожи и требует филировки ножницами: это примерно на 25 минут больше и около 30% к базовой цене для собаки того же размера." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "GroomDay", "item": "https://itzhaolei.github.io/groomday-site/ru/" },
+        { "@type": "ListItem", "position": 2, "name": "Калькулятор стоимости груминга", "item": "https://itzhaolei.github.io/groomday-site/ru/kalkulyator-stoimosti-gruminga.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  var SIZES = {
+    small:  { label: 'мини',           low: 2000, high: 3000, hours: 1.0 },
+    medium: { label: 'средняя собака', low: 3000, high: 4500, hours: 1.5 },
+    large:  { label: 'крупная собака', low: 3800, high: 5500, hours: 2.0 },
+    giant:  { label: 'гигант',         low: 5000, high: 7500, hours: 2.6 }
+  };
+  var COATS = {
+    short:  { label: 'Короткая шерсть',  mult: 0.95 },
+    medium: { label: 'Средняя шерсть',   mult: 1.00 },
+    long:   { label: 'Длинная шерсть',   mult: 1.15 },
+    double: { label: 'Двойная шерсть',   mult: 1.25 },
+    curly:  { label: 'Кудрявая шерсть',  mult: 1.30 }
+  };
+  var SERVICES = {
+    full:      { label: 'комплексная стрижка', mult: 1.00, hmult: 1.00 },
+    tidy:      { label: 'гигиеническая',       mult: 0.75, hmult: 0.70 },
+    bathbrush: { label: 'купание и сушка',     mult: 0.60, hmult: 0.55 },
+    deshed:    { label: 'вычёсывание линьки',  mult: 0.85, hmult: 0.90 },
+    puppy:     { label: 'первый визит щенка',  mult: 0.70, hmult: 0.70 }
+  };
+  var ADDONS = [
+    { id: 'nails',     label: 'Когти',                    price: 400, hours: 0.2 },
+    { id: 'teeth',     label: 'Чистка зубов',             price: 300, hours: 0.1 },
+    { id: 'medicated', label: 'Лечебное купание',         price: 600, hours: 0.1 },
+    { id: 'demat',     label: 'Колтуны (за 15 мин)',      price: 700, hours: 0.25 },
+    { id: 'flea',      label: 'Блохи и клещи',            price: 400, hours: 0.1 },
+    { id: 'scissor',   label: 'Филировка ножницами',      price: 900, hours: 0.3 }
+  ];
+
+  var host = document.getElementById('addons');
+  ADDONS.forEach(function (a) {
+    var l = document.createElement('label');
+    l.innerHTML = '<input type="checkbox" id="ad-' + a.id + '" data-price="' + a.price +
+                  '" data-hours="' + a.hours + '"><span>' + a.label +
+                  ' <span style="color:#67676F">+' + a.price + ' ₽</span></span>';
+    host.appendChild(l);
+  });
+
+  function money(n) { return Math.round(n).toLocaleString('ru-RU') + ' ₽'; }
+  function hours(n) {
+    var h = Math.floor(n), m = Math.round((n - h) * 60);
+    if (m === 60) { h += 1; m = 0; }
+    // «0 ч 48 мин» — так не говорят; меньше часа пишем только минутами.
+    if (h === 0) return m + ' мин';
+    return h + ' ч' + (m ? ' ' + m + ' мин' : '');
+  }
+  function round100(n) { return Math.round(n / 100) * 100; }
+
+  function calc() {
+    var size = SIZES[document.getElementById('size').value];
+    var coat = COATS[document.getElementById('coat').value];
+    var svc = SERVICES[document.getElementById('service').value];
+    var target = parseFloat(document.getElementById('target').value) || 1500;
+    var capacity = parseInt(document.getElementById('capacity').value, 10) || 20;
+
+    var addonPrice = 0, addonHours = 0;
+    ADDONS.forEach(function (a) {
+      var el = document.getElementById('ad-' + a.id);
+      if (el && el.checked) { addonPrice += a.price; addonHours += a.hours; }
+    });
+
+    var mult = coat.mult * svc.mult;
+    var low = round100(size.low * mult + addonPrice);
+    var high = round100(size.high * mult + addonPrice);
+    var mid = (low + high) / 2;
+    var hrs = size.hours * coat.mult * svc.hmult + addonHours;
+    var perHour = mid / hrs;
+
+    document.getElementById('priceRange').textContent = money(low) + ' – ' + money(high);
+    document.getElementById('jobLabel').textContent =
+      coat.label + ' · ' + svc.label + ' · ' + size.label;
+    document.getElementById('hours').textContent = hours(hrs);
+    document.getElementById('addonTotal').textContent = money(addonPrice);
+    document.getElementById('effective').textContent = money(perHour);
+    document.getElementById('perHour').textContent =
+      '≈ ' + money(perHour) + '/ч при ' + hours(hrs) + ' на столе';
+    document.getElementById('week').textContent = money(mid * capacity);
+    document.getElementById('month').textContent = money(mid * capacity * 4.33);
+
+    var hint = document.getElementById('hint');
+    if (perHour + 0.5 < target) {
+      hint.className = 'hint';
+      hint.textContent = 'Ниже вашей цели ' + money(target) + '/ч на ' + money(target - perHour) +
+        '. Либо работа недооценена по времени, либо шерсть посчитана как более лёгкая.';
+    } else {
+      hint.className = 'hint ok';
+      hint.textContent = 'Не ниже вашей цели ' + money(target) + '/ч.';
+    }
+  }
+
+  ['size', 'coat', 'service', 'target', 'capacity'].forEach(function (id) {
+    document.getElementById(id).addEventListener('change', calc);
+    document.getElementById(id).addEventListener('input', calc);
+  });
+  document.getElementById('addons').addEventListener('change', calc);
+  calc();
+})();
+</script>
+</body>
+</html>
