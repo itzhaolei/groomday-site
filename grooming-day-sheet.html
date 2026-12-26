@@ -82,6 +82,17 @@
   footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13.5px;color:var(--muted)}
   footer a{color:var(--muted)}
 
+  #pickup{scroll-margin-top:82px;background:#f1f5ef;border:1px solid #d1dfd5;border-radius:18px;padding:clamp(16px,4vw,32px);margin:24px 0;line-height:1.5}
+  #pickup .kicker{font-size:.77rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#235c4e}
+  #pickup h2{margin:8px 0 12px;font-size:clamp(1.35rem,4vw,1.85rem)}
+  #pickup details{background:#fff;border:1px solid #c5d6ce;border-radius:12px;overflow-wrap:anywhere}
+  #pickup summary{font-weight:650;padding:14px 16px;cursor:pointer;color:#155444}
+  #pickup summary:focus-visible{outline:3px solid #174f40;outline-offset:-4px;border-radius:11px}
+  #pickup .answer{padding:0 16px 6px}
+  #pickup .plan{list-style:none;margin:16px 0;padding:0;font-size:.95rem}
+  #pickup li{display:flex;flex-wrap:wrap;gap:4px 12px;padding:9px 0;border-top:1px solid #dee6e0;margin:0}
+  #pickup time{font-variant-numeric:tabular-nums;font-weight:650;min-width:6em}
+  #pickup .tip{margin:14px 0 0;font-size:.92rem}
   @media print{
     @page{size:A4 portrait;margin:12mm}
     body{background:#fff;font-size:11pt}
@@ -128,8 +139,9 @@
       <button class="btn" onclick="window.print()">Print this sheet</button>
       <a class="btn ghost" href="https://apps.apple.com/app/id6827575268">Download GroomDay (free)</a>
     </div>
-    <p class="fineprint">Prints on one A4 page. Nothing is stored, nothing is sent, no email required. GroomDay is free for up to 8 clients, with a one-time Pro purchase for unlimited clients.</p>
+    <p class="fineprint">Prints on one A4 page. You can print it without entering client details or an email address. GroomDay is free for up to 8 clients, with a one-time Pro purchase for unlimited clients.</p>
 
+    <p class="no-print"><a href="#pickup">Try a rebooking example before you print ↓</a></p>
     <div class="sheet-wrap">
       <table class="sheet">
         <caption>Grooming day sheet &nbsp;·&nbsp; date: ____________ &nbsp;·&nbsp; groomer: ____________</caption>
@@ -176,6 +188,27 @@
     </div>
 
     <p class="print-credit">Free printable day sheet from GroomDay — itzhaolei.github.io/groomday-site/grooming-day-sheet.html</p>
+
+    <section class="no-print" id="pickup" aria-labelledby="pickup-title">
+      <div class="kicker">Try it on paper · Fictional example</div>
+      <h2 id="pickup-title">Would you say yes to a 2 pm groom?</h2>
+      <p>It’s pickup time. Pip’s owner asks for the same full groom six weeks from today. Your last note says <b>90 minutes</b>. On that Monday, you’re free from 1 pm until your next dog arrives at <b>3 pm</b>. Allow 30 minutes for pickup and cleanup together.</p>
+      <details>
+        <summary>Check the slot on the day sheet</summary>
+        <div class="answer">
+          <p>A 2 pm start runs to 3:30 pm, before pickup and cleanup. Ask if 1 pm works instead. Here’s how the four half-hour rows fit on Monday 15 February 2027, six weeks after Monday 4 January.</p>
+          <ul class="plan">
+            <li><time datetime="13:00">1:00 pm</time> Pip · Full groom</li>
+            <li><time datetime="13:30">1:30 pm</time> Pip · Continue</li>
+            <li><time datetime="14:00">2:00 pm</time> Pip · Finish by 2:30 pm</li>
+            <li><time datetime="14:30">2:30 pm</time> Pickup and cleanup</li>
+          </ul>
+          <p>Once the owner agrees, write the booking on the February sheet. Read it back together. “Monday 15 February at one, with pickup at two thirty.”</p>
+          <p>If the time doesn’t work, leave the slot open. If pickup and cleanup will take longer than 30 minutes, offer an earlier start or another day. Keep the rest of your client list out of view.</p>
+        </div>
+      </details>
+      <p class="tip">Want last visit’s notes handy at pickup? <a href="https://apps.apple.com/app/id6827575268">See GroomDay on the App Store</a>. It’s free for up to 8 clients. A one-time Pro purchase unlocks unlimited clients. The printable sheet is free.</p>
+    </section>
 
     <h2>Why these six columns</h2>
     <p>Most printable planners are built for meetings, so they waste the only two things a grooming day actually needs: <b>how long the dog takes</b> and <b>what happens next to that dog</b>. The columns above come from how a single groomer's day is really shaped:</p>
