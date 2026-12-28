@@ -93,6 +93,10 @@
   #pickup li{display:flex;flex-wrap:wrap;gap:4px 12px;padding:9px 0;border-top:1px solid #dee6e0;margin:0}
   #pickup time{font-variant-numeric:tabular-nums;font-weight:650;min-width:6em}
   #pickup .tip{margin:14px 0 0;font-size:.92rem}
+  #first-book{scroll-margin-top:82px}
+  #first-book h2{margin-top:0;color:var(--ink)}
+  #first-book .sample-record{background:var(--accent-soft);border-left:3px solid var(--accent);padding:14px 16px;color:var(--ink);overflow-wrap:anywhere}
+  #first-book a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
   @media print{
     @page{size:A4 portrait;margin:12mm}
     body{background:#fff;font-size:11pt}
@@ -135,13 +139,13 @@
     <h1>A printable day sheet for one-chair dog grooming</h1>
     <p class="lede">This is the paper layout most solo groomers already draw by hand: a whole day on one page, 30-minute rows from 8am to 6pm, and one line per dog. Print it, or use the columns as the checklist for whatever app you pick — including ours.</p>
 
-    <div class="btn-row no-print">
+    <div class="btn-row no-print" id="download">
       <button class="btn" onclick="window.print()">Print this sheet</button>
       <a class="btn ghost" href="https://apps.apple.com/app/id6827575268">Download GroomDay (free)</a>
     </div>
     <p class="fineprint">Prints on one A4 page. You can print it without entering client details or an email address. GroomDay is free for up to 8 clients, with a one-time Pro purchase for unlimited clients.</p>
 
-    <p class="no-print"><a href="#pickup">Try a rebooking example before you print ↓</a></p>
+    <p class="no-print"><a href="#first-book">New to the app? Start with a fictional sample day ↓</a><br><a href="#pickup">Try a rebooking example before you print ↓</a></p>
     <div class="sheet-wrap">
       <table class="sheet">
         <caption>Grooming day sheet &nbsp;·&nbsp; date: ____________ &nbsp;·&nbsp; groomer: ____________</caption>
@@ -188,6 +192,24 @@
     </div>
 
     <p class="print-credit">Free printable day sheet from GroomDay — itzhaolei.github.io/groomday-site/grooming-day-sheet.html</p>
+
+    <section class="note no-print" id="first-book" aria-labelledby="first-book-title">
+      <h2 id="first-book-title">Try the daybook before adding a real client</h2>
+      <p>You can explore GroomDay with fictional records. No client photo, phone number or email is needed for this exercise.</p>
+      <ol>
+        <li><b>Start with a new, empty book.</b> On the first screen, tap <b>Load a sample day</b>. It adds five fictional clients and five example bookings. The service amounts are examples, not money you have received. If you already keep real records in GroomDay, skip this step and read the fictional example below.</li>
+        <li><b>Open a completed sample visit.</b> Review its date, service and price. In a client’s history, a visit note belongs beside the date it was written for. The sample day starts without visit notes; the text below is a separate fictional example, not a note preloaded in the app.</li>
+        <li><b>Ask before repeating the service.</b> Check what the owner wants this time. If you agree to book again, GroomDay can create one next visit from a completed appointment. Review the new date, time, service and price against your daybook. Nothing here confirms a date for the owner or sends an automatic client message.</li>
+      </ol>
+      <div class="sample-record" aria-label="Separate fictional visit note example">
+        <b>Fictional note example · Pip</b><br>
+        <b>Last visit:</b> “Tail left long.”<br>
+        <b>Next visit:</b> Ask whether the owner wants the same style, then agree a date together.
+      </div>
+      <p class="fineprint">Up to 8 clients are free. Pro is a one-time purchase for unlimited clients, CSV export and weekly reports. Check the price in your App Store. Moving your book with a backup file is a separate free feature.</p>
+      <p class="fineprint">Keep exports private: a full CSV can include owner and pet names, phone numbers and visit notes. Check what is in the file and who should receive it. CSV is for spreadsheet work; use the backup-file feature to move your book. <a href="privacy.html">Read the privacy policy</a>.</p>
+      <p><a href="#download">Find GroomDay on the App Store above</a> · <a href="#pickup">Try the paper rebooking example next</a></p>
+    </section>
 
     <section class="no-print" id="pickup" aria-labelledby="pickup-title">
       <div class="kicker">Try it on paper · Fictional example</div>
