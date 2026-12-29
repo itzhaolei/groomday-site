@@ -7,7 +7,7 @@
 <title>GroomDay — Suporte (português)</title>
 <style>
   :root { color-scheme: light; }
-  body { margin:0; background:#F4F5F7; color:#1B1B1F;
+  body { overflow-wrap:anywhere; margin:0; background:#F4F5F7; color:#1B1B1F;
          font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
   main { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
   h1 { font-size:28px; letter-spacing:-.5px; margin:0 0 6px; }
@@ -53,21 +53,28 @@
   <p class="cta"><a href="https://apps.apple.com/app/id6827575268">Baixar o GroomDay na App Store</a></p>
   <p class="lang">English: <a href="../support.html">Support</a> · 日本語: <a href="../ja/support.html">サポート</a> · Italiano: <a href="../it/support.html">Assistenza</a> · 한국어: <a href="../ko/support.html">지원</a> · Deutsch: <a href="../de/support.html">Support</a> · Français: <a href="../fr/support.html">Assistance</a> · Español: <a href="../es/support.html">Ayuda</a> · Русский: <a href="../ru/support.html">Поддержка</a> · 繁體中文: <a href="../zh-Hant/support.html">支援</a></p>
 
+  <div class="q" id="backup-check-help">
+    <h2>Antes de trocar de celular, confira o backup</h2>
+    <p><a href="../backup-check/">Conferir um backup salvo</a> no GroomDay 1.8 (.gdbak ou .json). A ferramenta só tem interface em inglês, japonês e chinês tradicional; não há interface em português.</p>
+    <p>O arquivo é lido nesta aba, sem upload nem conta. A ferramenta verifica apenas a estrutura, as quantidades e o início dos dados das fotos: não restaura a agenda nem garante que todas as imagens abram. Arquivos muito grandes ou de outro formato podem não ser aceitos. Guarde o aparelho antigo e o backup até conferir clientes, agendamentos e fotos no GroomDay.</p>
+    <p>O backup pode conter contatos dos tutores, anotações e fotos e não tem proteção por senha. Guarde-o onde só pessoas autorizadas tenham acesso. Não envie backups nem fotos de clientes por e-mail ao pedir ajuda.</p>
+  </div>
+
   <div class="q">
     <h2>Troquei de iPhone e os agendamentos sumiram</h2>
-    <p>O GroomDay guarda os dados no espaço privado do app: apagar o app apaga a agenda. Esse é o preço de não ter conta nem nuvem. A cópia de segurança existe exatamente para isso: <strong>Ajustes → Dados → Guardar um ficheiro de cópia</strong>, e deixe o arquivo onde você confia. No aparelho novo, coloque-o na pasta GroomDay do app Arquivos e toque em <strong>Ajustes → Dados → Restaurar a partir de uma cópia</strong>. Salvar e restaurar são gratuitos, não precisa de compra.</p>
-    <p><strong>O que vai no arquivo.</strong> A partir da versão 1.4 a cópia leva também as fotos: a agenda e as imagens antes/depois viajam em um único arquivo, e o app avisa — «Este arquivo inclui ◯ fotos: elas são restauradas junto com a agenda». Na 1.3 o arquivo leva só a agenda e as fotos ficam no backup do aparelho: se você ainda está na 1.3, mantenha um backup do iCloud ou do computador do telefone até atualizar.</p>
+    <p>O GroomDay guarda os dados no espaço privado do app: apagar o app apaga a agenda. Esse é o preço de não ter conta nem nuvem. A cópia de segurança existe exatamente para isso: <strong>Ajustes → Guardar um ficheiro de cópia</strong>, e deixe o arquivo onde você confia. No aparelho novo, coloque-o na pasta GroomDay do app Arquivos e toque em <strong>Ajustes → Restaurar a partir de uma cópia</strong>. Salvar e restaurar são gratuitos, não precisa de compra.</p>
+    <p><strong>O que vai no arquivo.</strong> A partir da versão 1.4, o backup pode incluir os dados das fotos junto com a agenda. Só as fotos realmente incluídas podem ser recuperadas: confira a quantidade e os avisos de fotos ausentes antes de salvar ou restaurar. O JSON antigo da 1.3 contém referências, não imagens; mantenha os originais ou um backup do aparelho que realmente os contenha. A verificação na web não recria fotos ausentes.</p>
   </div>
 
   <div class="q">
     <h2>A restauração apaga o que já está neste telefone?</h2>
-    <p>Sim. A restauração substitui a agenda inteira do aparelho, porque misturar duas agendas pela metade é pior que qualquer uma delas. Mas nada é sobrescrito sem registro: antes de substituir, o GroomDay salva a agenda que está no telefone como cópia automática, listada em <em>Salvo automaticamente antes de restaurar</em>. Escolha essa cópia para voltar atrás. O GroomDay guarda só a cópia automática mais recente — a próxima restauração substitui essa — para a lista não encher. São arquivos de cópia comuns na pasta GroomDay; para excluir um, abra <strong>Arquivos → No meu iPhone → GroomDay</strong>.</p>
+    <p>Sim. A restauração substitui a agenda inteira do aparelho, porque misturar duas agendas pela metade é pior que qualquer uma delas. Mas nada é sobrescrito sem registro: antes de substituir, o GroomDay salva a agenda que está no telefone como cópia automática, listada em <em>Salvo automaticamente antes de uma alteração</em>. Escolha essa cópia para voltar atrás. O GroomDay guarda só a cópia automática mais recente — a próxima restauração substitui essa — para a lista não encher. São arquivos de cópia comuns na pasta GroomDay; para excluir um, abra <strong>Arquivos → No meu iPhone → GroomDay</strong>.</p>
   </div>
 
   <div class="q">
     <h2>Se eu excluir um cliente, as fotos vão junto?</h2>
     <p>Sim. Excluir um cliente remove o cliente, todos os agendamentos dele e as fotos antes/depois desses agendamentos — a confirmação avisa antes de você tocar.</p>
-    <p><strong>Depende da versão:</strong> da 1.5 em diante, o GroomDay grava uma cópia de segurança na pasta GroomDay antes de excluir e a lista em <strong>Ajustes → Restaurar a partir de uma cópia</strong> com o rótulo «Salvo automaticamente antes de uma alteração»; escolhendo-a, voltam o cliente, os agendamentos e as fotos (só fica a cópia mais recente). Na 1.4 e anteriores essa cópia não existe: excluir é definitivo. Se você acha que vai precisar delas, salve uma cópia antes: <strong>Ajustes → Dados → Guardar um ficheiro de cópia</strong> coloca agenda e fotos em um único arquivo. Para remover só um atendimento, exclua o agendamento, não o cliente.</p>
+    <p><strong>Depende da versão:</strong> da 1.5 em diante, o GroomDay grava uma cópia de segurança na pasta GroomDay antes de excluir e a lista em <strong>Ajustes → Restaurar a partir de uma cópia</strong> com o rótulo «Salvo automaticamente antes de uma alteração»; escolhendo-a, voltam o cliente e os agendamentos, com as fotos realmente incluídas nessa cópia (só fica a cópia mais recente). Na 1.4 e anteriores essa cópia não existe: excluir é definitivo. Se você acha que vai precisar delas, salve uma cópia antes: <strong>Ajustes → Guardar um ficheiro de cópia</strong> pode salvar a agenda e as fotos que o app consegue ler em um único arquivo. Para remover só um atendimento, exclua o agendamento, não o cliente.</p>
   </div>
 
   <div class="q">
@@ -77,7 +84,7 @@
 
   <div class="q">
     <h2>Paguei em outro aparelho</h2>
-    <p>Abra <strong>Ajustes → Restaurar compra</strong> e confirme que você entrou com a mesma Conta Apple da compra original.</p>
+    <p>Abra <strong>Ajustes → Restaurar compra</strong> e confirme que você entrou com a mesma Conta Apple da compra original. Restaurar a agenda e restaurar o Pro são processos diferentes; não é preciso pagar de novo só para solicitar a restauração da compra.</p>
   </div>
 
   <div class="q">

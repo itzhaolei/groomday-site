@@ -7,7 +7,7 @@
 <title>GroomDay — 支持</title>
 <style>
   :root { color-scheme: light; }
-  body { margin:0; background:#F4F5F7; color:#1B1B1F;
+  body { overflow-wrap:anywhere; margin:0; background:#F4F5F7; color:#1B1B1F;
          font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
   main { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
   h1 { font-size:28px; letter-spacing:-.5px; margin:0 0 6px; }
@@ -53,10 +53,17 @@
   <p class="cta"><a href="https://apps.apple.com/app/id6827575268">在 App Store 下载 GroomDay</a></p>
   <p class="lang">English: <a href="../support.html">Support</a> · 日本語: <a href="../ja/support.html">サポート</a> · Italiano: <a href="../it/support.html">Assistenza</a> · 한국어: <a href="../ko/support.html">지원</a> · 繁體中文: <a href="../zh-Hant/support.html">支援</a> · 简体中文: <a href="./">首页</a> · 本页</p>
 
+  <div class="q" id="backup-check-help">
+    <h2>换机前，先核对保存的备份</h2>
+    <p>可用<a href="../backup-check/">备份自检工具</a>检查 GroomDay 1.8 保存的 .gdbak 或 .json。工具界面只有英语、日语和繁体中文，暂不提供简体中文界面。</p>
+    <p>文件只在该分页内读取，不上传，也不需要账号。工具仅检查结构、记录数量及照片数据开头，不会恢复日程，也不保证每张图片都能打开；过大文件或其他格式可能不支持。请在 GroomDay 内核实客户、预约和照片后，再处理旧设备和备份。</p>
+    <p>备份可能包含宠物主人的联系方式、备注和照片，没有密码保护。请放在仅获授权人士可访问的位置；求助时不要通过邮件发送客户备份或照片。</p>
+  </div>
+
   <div class="q">
     <h2>重新安装后预约都不见了</h2>
     <p>GroomDay 的数据保存在 App 私有空间里，删除 App 就等于删掉整本日程。这是「没有账号、没有云」的代价。备份就是为这件事准备的：打开「设置 → 备份到文件」，把文件存到你放心的地方；换机后把它放进「文件」App 里的 GroomDay 文件夹，再点「设置 → 从备份恢复」。备份与恢复都免费，不需要购买。</p>
-    <p>1.4 版起照片也装在这个文件里，界面会写「此文件内含 ◯ 张照片，会和日程一起恢复」。1.3 导出的文件不含照片，照片跟着设备备份走——如果你还在 1.3，更新之前请保留 iCloud 或电脑备份。</p>
+    <p><strong>文件实际包含什么。</strong>1.4 起，备份可以把照片数据与日程保存在一起，但只能恢复实际包含的照片。保存或恢复前请核对照片数和缺失警告。1.3 的旧 JSON 只有照片引用，没有图片数据；请保留原图或确实包含原图的设备备份。网页自检不能重建缺失照片。</p>
   </div>
 
   <div class="q">
@@ -68,7 +75,7 @@
   <div class="q">
     <h2>删掉客户，照片会一起消失吗</h2>
     <p>删除客户会同时删掉这位客户、他名下的全部预约，以及这些预约上的美容前后照片——确认框会在你按下之前写明这一点。</p>
-    <p><strong>依版本而不同：</strong>1.5 版起，删除客户前会先在 GroomDay 文件夹里存一份安全副本，列在「设置 → 从备份恢复」清单中、标示为「改动前自动保存」，选它就能回到删除前，照片也会一起回来（只保留最近一份）。1.4 及更早的版本没有这份副本，删掉就是删掉，无法恢复。只想删掉某一次到店，请删那条预约，不要删客户。</p>
+    <p><strong>依版本而不同：</strong>1.5 版起，删除客户前会先在 GroomDay 文件夹里存一份安全副本，列在「设置 → 从备份恢复」清单中、标示为「改动前自动保存」，选它可恢复客户和预约，以及该副本实际包含的照片（只保留最近一份）。1.4 及更早的版本没有这份副本，删掉就是删掉，无法恢复。只想删掉某一次到店，请删那条预约，不要删客户。</p>
   </div>
 
   <div class="q">
@@ -84,7 +91,7 @@
 
   <div class="q">
     <h2>在另一台设备上付过款</h2>
-    <p>请打开「设置 → 恢复购买」，并确认使用的是当初购买时的同一个 Apple 账号。</p>
+    <p>请打开「设置 → 恢复购买」，并确认使用的是当初购买时的同一个 Apple 账号。 恢复日程与恢复 Pro 购买是两件事；不需要为了请求恢复购买而再次付款。</p>
   </div>
 
   <div class="q">

@@ -7,7 +7,7 @@
 <title>GroomDay — Support (Deutsch)</title>
 <style>
   :root { color-scheme: light; }
-  body { margin:0; background:#F4F5F7; color:#1B1B1F;
+  body { overflow-wrap:anywhere; margin:0; background:#F4F5F7; color:#1B1B1F;
          font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
   main { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
   h1 { font-size:28px; letter-spacing:-.5px; margin:0 0 6px; }
@@ -53,21 +53,28 @@
   <p class="cta"><a href="https://apps.apple.com/app/id6827575268">GroomDay im App Store laden</a></p>
   <p class="lang">English: <a href="../support.html">Support</a> · 日本語: <a href="../ja/support.html">サポート</a> · Italiano: <a href="../it/support.html">Assistenza</a> · 한국어: <a href="../ko/support.html">지원</a> · Français: <a href="../fr/support.html">Assistance</a> · Español: <a href="../es/support.html">Ayuda</a> · Português: <a href="../pt/support.html">Suporte</a> · Русский: <a href="../ru/support.html">Поддержка</a> · 繁體中文: <a href="../zh-Hant/support.html">支援</a></p>
 
+  <div class="q" id="backup-check-help">
+    <h2>Vor dem Handywechsel: Sicherung prüfen</h2>
+    <p><a href="../backup-check/">Eine gespeicherte Sicherung prüfen</a> — für .gdbak- oder .json-Dateien aus GroomDay 1.8. Die Prüfung ist nur auf Englisch, Japanisch und traditionellem Chinesisch verfügbar; eine deutsche Oberfläche gibt es nicht.</p>
+    <p>Die Datei wird in diesem Tab gelesen, ohne Upload oder Konto. Geprüft werden Struktur, Anzahlen und der Anfang der Fotodaten. Das stellt kein Terminbuch wieder her und garantiert nicht, dass jedes Bild geöffnet werden kann. Sehr große Dateien oder andere Formate werden möglicherweise nicht unterstützt. Behalte das alte Gerät und die Sicherung, bis du Kunden, Termine und Fotos in GroomDay geprüft hast.</p>
+    <p>Die Sicherung kann Kontaktdaten der Tierhalter, Notizen und Fotos enthalten und ist nicht passwortgeschützt. Bewahre sie so auf, dass nur berechtigte Personen Zugriff haben. Sende keine Kundensicherungen oder Kundenfotos per E-Mail an den Support.</p>
+  </div>
+
   <div class="q">
     <h2>Neues iPhone — und die Termine sind weg</h2>
-    <p>GroomDay legt seine Daten im privaten Speicher der App ab: Wer die App löscht, löscht das Terminbuch. Das ist der Preis dafür, dass es kein Konto und keine Cloud gibt. Genau dafür gibt es die Sicherung: <strong>Einstellungen → Daten → Sicherungsdatei erstellen</strong>, und lege die Datei dort ab, wo du ihr vertraust. Auf dem neuen Gerät legst du sie in der Datei-App in den Ordner GroomDay und tippst auf <strong>Einstellungen → Daten → Aus Sicherung wiederherstellen</strong>. Sichern und Wiederherstellen kosten nichts, dafür braucht es keinen Kauf.</p>
-    <p><strong>Was in der Datei steckt.</strong> Ab Version 1.4 nimmt die Sicherung die Fotos mit, Terminbuch und Vorher-nachher-Bilder reisen also in einer Datei; die App sagt es dir: „In dieser Datei sind ◯ Fotos enthalten – sie werden mit dem Terminbuch wiederhergestellt.“ In 1.3 enthält die Datei nur das Terminbuch, und die Fotos bleiben beim Gerätebackup — wenn du noch auf 1.3 bist, halte ein iCloud- oder Computer-Backup des Telefons, bis du aktualisierst.</p>
+    <p>GroomDay legt seine Daten im privaten Speicher der App ab: Wer die App löscht, löscht das Terminbuch. Das ist der Preis dafür, dass es kein Konto und keine Cloud gibt. Genau dafür gibt es die Sicherung: <strong>Einstellungen → Sicherungsdatei erstellen</strong>, und lege die Datei dort ab, wo du ihr vertraust. Auf dem neuen Gerät legst du sie in der Datei-App in den Ordner GroomDay und tippst auf <strong>Einstellungen → Aus Sicherung wiederherstellen</strong>. Sichern und Wiederherstellen kosten nichts, dafür braucht es keinen Kauf.</p>
+    <p><strong>Was in der Datei steckt.</strong> Seit Version 1.4 kann eine Sicherung Fotodaten zusammen mit dem Terminbuch enthalten. Nur tatsächlich enthaltene Fotos lassen sich zurückholen: Prüfe vor dem Sichern oder Wiederherstellen die Fotoanzahl und Hinweise auf fehlende Fotos. Alte JSON-Dateien aus 1.3 enthalten Verweise, keine Bilddaten. Behalte die Originale oder ein Gerätebackup, das sie tatsächlich enthält. Die Webprüfung rekonstruiert keine fehlenden Bilder.</p>
   </div>
 
   <div class="q">
     <h2>Ersetzt die Wiederherstellung, was schon auf diesem Telefon liegt?</h2>
-    <p>Ja. Eine Wiederherstellung ersetzt das ganze Terminbuch auf dem Gerät, denn zwei halbe Bücher zusammenzumischen ist schlimmer als jedes einzelne. Nichts geschieht aber ohne Spur: Bevor etwas überschrieben wird, legt GroomDay das Buch, das gerade auf dem Telefon liegt, als automatische Sicherung ab — gelistet unter <em>Automatisch vor dem Wiederherstellen gespeichert</em>. Wähle sie, um zurückzugehen. GroomDay behält nur die neueste automatische Sicherung, die nächste Wiederherstellung ersetzt sie, damit die Liste nicht vollläuft. Es sind gewöhnliche Sicherungsdateien im Ordner GroomDay; zum Löschen öffnest du <strong>Dateien → Auf meinem iPhone → GroomDay</strong>.</p>
+    <p>Ja. Eine Wiederherstellung ersetzt das ganze Terminbuch auf dem Gerät, denn zwei halbe Bücher zusammenzumischen ist schlimmer als jedes einzelne. Nichts geschieht aber ohne Spur: Bevor etwas überschrieben wird, legt GroomDay das Buch, das gerade auf dem Telefon liegt, als automatische Sicherung ab — gelistet unter <em>Automatisch vor einer Änderung gespeichert</em>. Wähle sie, um zurückzugehen. GroomDay behält nur die neueste automatische Sicherung, die nächste Wiederherstellung ersetzt sie, damit die Liste nicht vollläuft. Es sind gewöhnliche Sicherungsdateien im Ordner GroomDay; zum Löschen öffnest du <strong>Dateien → Auf meinem iPhone → GroomDay</strong>.</p>
   </div>
 
   <div class="q">
     <h2>Wenn ich einen Kunden lösche, gehen die Fotos mit?</h2>
     <p>Ja. Das Löschen eines Kunden entfernt den Kunden, alle seine Termine und die Vorher-nachher-Fotos dieser Termine — die Rückfrage sagt es, bevor du tippst.</p>
-    <p><strong>Hängt von der Version ab:</strong> Ab 1.5 legt GroomDay vor dem Löschen eine Sicherheitskopie im GroomDay-Ordner ab und listet sie unter <strong>Einstellungen → Aus Sicherung wiederherstellen</strong> mit dem Label „Automatisch vor einer Änderung gespeichert“ — wählst du sie, kommen Kunde, Termine und Fotos zurück (nur die jüngste Kopie bleibt). 1.4 und früher kennen diese Kopie nicht: dort ist Löschen endgültig. Wenn du sie später brauchen könntest, sichere vorher: <strong>Einstellungen → Daten → Sicherungsdatei erstellen</strong> packt Buch und Fotos in eine Datei. Um nur einen Besuch zu entfernen, lösche den Termin, nicht den Kunden.</p>
+    <p><strong>Hängt von der Version ab:</strong> Ab 1.5 legt GroomDay vor dem Löschen eine Sicherheitskopie im GroomDay-Ordner ab und listet sie unter <strong>Einstellungen → Aus Sicherung wiederherstellen</strong> mit dem Label „Automatisch vor einer Änderung gespeichert“ — wählst du sie, kommen Kunde und Termine sowie die tatsächlich enthaltenen Fotos zurück (nur die jüngste Kopie bleibt). 1.4 und früher kennen diese Kopie nicht: dort ist Löschen endgültig. Wenn du sie später brauchen könntest, sichere vorher: <strong>Einstellungen → Sicherungsdatei erstellen</strong> kann Buch und tatsächlich lesbare Fotos in einer Datei speichern. Um nur einen Besuch zu entfernen, lösche den Termin, nicht den Kunden.</p>
   </div>
 
   <div class="q">
@@ -77,7 +84,7 @@
 
   <div class="q">
     <h2>Ich habe auf einem anderen Gerät bezahlt</h2>
-    <p>Öffne <strong>Einstellungen → Kauf wiederherstellen</strong> und stelle sicher, dass du mit derselben Apple-ID angemeldet bist wie beim Kauf.</p>
+    <p>Öffne <strong>Einstellungen → Kauf wiederherstellen</strong> und stelle sicher, dass du mit derselben Apple-ID angemeldet bist wie beim Kauf. Terminbuch und Pro werden getrennt wiederhergestellt. Nur um die Wiederherstellung des Kaufs anzufordern, musst du nicht erneut bezahlen.</p>
   </div>
 
   <div class="q">
