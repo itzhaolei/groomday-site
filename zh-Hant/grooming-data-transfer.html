@@ -37,7 +37,7 @@
     --radius:16px;
   }
   *{box-sizing:border-box}
-  body{
+  body{overflow-wrap:anywhere;
     margin:0;background:var(--paper);color:var(--ink);
     font:16.5px/1.85 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
     -webkit-font-smoothing:antialiased;
@@ -73,7 +73,7 @@
   table.checks{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px}
   table.checks th,table.checks td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
   table.checks th{font-size:12.5px;color:var(--muted);font-weight:600}
-  table.checks td.yes{color:var(--accent);font-weight:600;white-space:nowrap}
+  table.checks td.yes{color:var(--accent);font-weight:600;white-space:normal}
   table.checks td.no{color:#8A5A2B}
 
   footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13.5px;color:var(--muted)}
@@ -99,6 +99,8 @@
   <h1>換新 iPhone，把預約本和照片一起帶過去</h1>
   <p class="lede">一個人開店，換手機最怕的不是手機，是「預約本會不會不見」。GroomDay 會把客戶、預約、價目表和設定寫成一個檔案交給你保管，新手機再把它讀回來。這一頁寫的是手續，以及<b>每個版本的備份檔裡到底裝了什麼</b>。</p>
 
+  <aside class="note" id="backup-check-18"><h2>換機前先檢查1.8保存的備份</h2><p>使用<a href="../backup-check/">本機備份自檢</a>，在這個分頁內核對.gdbak或.json的記錄數量與照片項目，不上傳，也不需要帳號。它不會還原預約本、完整驗證所有欄位，或保證每張圖片都能開啟；過大或無法識別的格式可能不支援。工具介面提供英語、日語與繁體中文。</p><p>備份可能含有飼主聯絡資料、備註與照片，沒有密碼保護。請放在只有獲授權人士可存取的位置，不要把客戶備份或照片寄給支援信箱。請在GroomDay內核實還原結果後，再處理舊裝置與原始檔案。</p></aside>
+
   <h2>哪些資料會跟著走</h2>
   <table class="checks">
     <thead>
@@ -109,25 +111,23 @@
       <tr><td>預約（日期時間、服務項目、金額、狀態）</td><td class="yes">有</td></tr>
       <tr><td>價目表（項目名稱、所需時間、價格）</td><td class="yes">有</td></tr>
       <tr><td>設定（幣別、一週從哪天開始、提醒）</td><td class="yes">有</td></tr>
-      <tr><td>美容前後照片</td><td class="no">1.4 版起有 · 1.3 以前只記檔名</td></tr>
+      <tr><td>美容前後照片</td><td class="no">1.4起可包含匯出時讀得到且實際收錄的照片；舊JSON只含檔名</td></tr>
     </tbody>
   </table>
 
-  <div class="note">
-    <b>如果你還在 1.3 或更早的版本。</b>備份檔裡沒有照片本身，只記下照片的檔名。換機後打開預約，照片的位置會顯示 <b>Photo missing</b>，照片本人留在舊手機裡。<b>1.4 版起</b>照片會裝進同一個檔案，就沒有這個限制。
-  </div>
+  <div class="note"><b>舊檔案需要特別留意。</b>1.3或更早的一般JSON只有照片檔名，不含圖片資料。之後的.gdbak可收錄保存時讀取得到、且實際放入的照片。請核對照片不足警告；檔案裡沒有的圖片無法憑空還原。</div>
 
   <h2>換機步驟（舊機 → 新機）</h2>
   <ol>
-    <li><b>在舊機上存檔。</b>設定 →「<b>備份到檔案</b>」，檔案會出現在「檔案」App 的 GroomDay 資料夾裡，檔名像 <code>groomday-backup-20261125-1600.gdbak</code>。會裝照片的版本，檔案大約每張照片多幾 MB。</li>
-    <li><b>把檔案搬到新機。</b>AirDrop、iCloud 雲碟、寄信給自己、接線都可以。放在「在我的 iPhone 上」的話，下一步比較好選。</li>
-    <li><b>在新機裝好 GroomDay。</b>用同一個 Apple ID 從 App Store 重新下載。一次買斷的 Pro 用同一個 Apple ID 不會再收費；如果 App 沒認出來，設定 →「<b>回復購買</b>」。</li>
-    <li><b>讀回來。</b>設定 →「<b>從備份還原</b>」，選剛剛搬過來的檔案。這個動作會<b>取代新機上現有的內容</b>，所以會先問一次：「<b>要取代這本行事曆嗎？</b>」</li>
-    <li><b>對三個數字。</b>客戶數、最近幾筆預約、價目表裡的一個價格，跟舊機一樣就對了。1.4 版起再打開一組前後對比照片確認。</li>
+    <li><b>在舊機保存。</b>在設定選「<b>備份到檔案</b>」，等待完成後，保存在找得到的位置；如有照片不足警告，先核對再繼續。</li>
+    <li><b>把檔案搬到新機。</b>選擇有權用於客戶資料的方式與目的地，例如AirDrop、接線或獲准的「檔案」儲存位置。雲端或共用資料夾中的副本也要管理，不要預設用一般電子郵件傳送客戶預約本。</li>
+    <li><b>另行回復Pro。</b>安裝GroomDay，使用當初購買的Apple帳號，在設定選「<b>回復購買</b>」。要求回復不需要再次購買；若未恢復，保留畫面訊息並聯絡支援，不要附上客戶預約本，也不要認定再買一次就能解決。</li>
+    <li><b>還原預約本。</b>在設定選「<b>從備份還原</b>」，挑選信任的保存檔。這會取代裝置上現有的預約本，請在確定前核對數量與照片不足警告。</li>
+    <li><b>檢查結果。</b>把客戶數、未來預約及熟悉項目的價格與舊機對照，並開啟熟悉的前後照片。確認完成前，保留舊機與備份。</li>
   </ol>
 
   <h2>按下「取代」之前</h2>
-  <p>還原會取代新機上已經有的資料。從空白還原沒問題；但如果你<b>已經先打了幾筆預約</b>，又還原了另一個檔案，那幾筆就會不見。</p>
+  <p>還原會取代新機現有的預約本。若裡面有需要的內容，包括剛輸入的預約，請先保存目前的預約本。自動安全副本可以協助回復，但不應因此丟掉自己保存的原始備份。</p>
   <p><b>1.4 版起</b>，App 會在取代之前自動留一份目前的預約本。它會排在同一個「<b>從備份還原</b>」清單裡，<b>標題是留下來的那一刻</b>，下面那行寫著「<b>變更前自動儲存</b>」，選它就回到取代前。只保留最近的一份。</p>
   <div class="note">
     <b>1.3 以前沒有這份自動副本。</b>還原之前，自己先把目前的內容也備份一次比較安全。多存幾個檔案不會有代價。
@@ -135,13 +135,13 @@
 
   <h2>常被問到的幾件事</h2>
   <h3>用 iCloud 的手機備份還原，App 的資料也會回來嗎</h3>
-  <p>整台 iPhone 從裝置備份還原，App 的資料通常會一起回來。但 App 裡的照片放在 App 自己的儲存空間，如果你平常用的是「照片另外搬」這種不經過裝置備份的做法，就可能缺。最確定的做法還是這一頁寫的：<b>自己做出 App 的備份檔，再搬過去</b>。</p>
+  <p>這一頁說明App檔案的搬移方式，不保證整台裝置的還原結果。無論用哪種方式，都應先開啟還原後的客戶、未來預約與熟悉照片，再清除舊機。能從該檔還原的，只有其中實際包含的圖片資料。</p>
 
   <h3>檔案多大</h3>
-  <p>只有客戶和預約的話是幾百 KB。會裝照片的版本，每張照片再加幾 MB，超過 500 張時寫檔會花一點時間。存檔期間請不要關掉 App。</p>
+  <p>大小取決於實際收錄照片的數量與容量。保存期間請不要關閉App；若失敗，保留舊機與既有檔案，檢查可用空間後在App內重試。沒有完整保存的檔案不能算作已核實的備份。</p>
 
   <h3>傳給客人的提醒文字也會帶過去嗎</h3>
-  <p>每筆預約的日期、項目、金額都會帶過去。提醒文字是每次分享時才由 App 組出來的，所以沒有東西要搬，也不會壞掉。</p>
+  <p>每筆預約的日期、項目和金額都在預約本內。提醒文案在選擇分享時產生，不代表已自動確認送達客戶。訊息歷史不在這份預約本備份內，送出前請核對收件人與內容。</p>
 
   <h3>舊機可以直接拿去折抵嗎</h3>
   <p>先在新機上打開客戶、預約、照片都確認過了，再清除舊機。順序顛倒的話，連那份自動副本都會跟著舊機一起消失。</p>
@@ -151,7 +151,7 @@
     <a class="btn" href="https://apps.apple.com/tw/app/id6827575268">在 App Store 上看</a>
     <a class="btn ghost" href="../grooming-day-sheet.html">先用紙本的日別表</a>
   </div>
-  <p class="fineprint">一次買斷，沒有訂閱。免費版最多 8 位客戶，預約、備註、前後對比照片、每週營收都能用。不用註冊帳號，資料只存在手機裡。</p>
+  <p class="fineprint">免費版可保存8位客戶及其預約、備註和前後照片。Pro一次購買，提供不限客戶數、CSV匯出與每週營收報表；當地價格以App內顯示為準。沒有GroomDay帳號或預約本自動同步，匯出的副本需要另外保護。</p>
 
   <h2>相關頁面</h2>
   <ul>

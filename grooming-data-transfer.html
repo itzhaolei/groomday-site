@@ -37,7 +37,7 @@
     --radius:16px;
   }
   *{box-sizing:border-box}
-  body{
+  body{overflow-wrap:anywhere;
     margin:0;background:var(--paper);color:var(--ink);
     font:16.5px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
     -webkit-font-smoothing:antialiased;
@@ -100,6 +100,8 @@
   <h1>Moving the daybook and the photos to a new iPhone</h1>
   <p class="lede">For a one-chair studio, the frightening part of a new phone is not the phone — it is whether the daybook comes with it. GroomDay writes clients, appointments, the price list and settings into a single file you keep, and the new phone reads it back. This page is the procedure, and an honest account of <b>what lands inside the file on each version</b>.</p>
 
+  <aside class="note" id="backup-check-18"><h2>Check a saved 1.8 backup before changing phones</h2><p><a href="backup-check/">Open the local backup check</a> for a saved .gdbak or .json. It shows record counts and checks photo entries in this browser tab, without an upload or account. It does not restore your book, validate every field or guarantee that images open. Large or unrecognised files may not be supported. The tool is available in English, Japanese and Traditional Chinese.</p><p>Backups may contain owner contact details, notes and photos, and are not password protected. Keep them where only authorised people can access them. Do not send your client backup or photos to support. Keep the old device and original file until you have checked the restore in GroomDay.</p></aside>
+
   <h2>What actually travels</h2>
   <table class="checks">
     <thead>
@@ -110,25 +112,23 @@
       <tr><td>Appointments (date, time, service, price, status)</td><td class="yes">Included</td></tr>
       <tr><td>Price list (service name, duration, price)</td><td class="yes">Included</td></tr>
       <tr><td>Settings (currency, week start, reminders)</td><td class="yes">Included</td></tr>
-      <tr><td>Before &amp; after photos</td><td class="no">Included from 1.4 onwards · file names only on 1.3 and earlier</td></tr>
+      <tr><td>Before &amp; after photos</td><td class="no">May include readable photos actually exported in 1.4+ · old JSON contains file names, not images</td></tr>
     </tbody>
   </table>
 
-  <div class="note">
-    <b>If you are on 1.3 or earlier.</b> The backup file does not carry the images themselves, only the names of the photo files. After the move, opening a visit shows <b>Photo missing</b> where the picture should be — the pictures stayed on the old phone. <b>From 1.4 onwards</b> the photos travel inside the same file, so this limit no longer applies.
-  </div>
+  <div class="note"><b>Older files need special care.</b> A plain JSON backup from 1.3 or earlier contains photo names, not picture bytes. Later .gdbak files can carry photos that were readable and actually included when saved. Review missing-photo warnings: a file cannot recreate images it does not contain.</div>
 
   <h2>The move, old phone to new</h2>
   <ol>
-    <li><b>Save the file on the old phone.</b> Settings → <b>Save a backup file</b>. It lands in the GroomDay folder in the Files app, named like <code>groomday-backup-20261125-1600.gdbak</code>. On versions that carry photos, the file grows by roughly a few MB per photo.</li>
-    <li><b>Carry it across.</b> AirDrop, iCloud Drive, an email attachment or a cable all work. Leaving it in <i>On My iPhone</i> makes it easier to pick in step 4.</li>
-    <li><b>Install GroomDay on the new phone.</b> Download it again from the App Store with the same Apple ID. The one-time Pro unlock returns at no extra charge; if the app does not notice, Settings → <b>Restore purchase</b>.</li>
-    <li><b>Restore.</b> Settings → <b>Restore from a backup</b>, then pick the file you carried over. This replaces what is on the phone, so it asks once: <b>Replace this daybook?</b></li>
-    <li><b>Check three numbers.</b> The client count, the next few appointments, and one price from the price list — the same as on the old phone. From 1.4, open a before &amp; after photo as well.</li>
+    <li><b>Save the file on the old phone.</b> In Settings, choose <b>Save a backup file</b>, wait for saving to finish and keep the file somewhere you can find again. Review any missing-photo warning before proceeding.</li>
+    <li><b>Carry it across.</b> Choose a transfer method and destination you are authorised to use for client data, such as AirDrop, a cable or an approved Files location. A copy in a cloud or shared folder is a separate copy you must protect. Do not treat ordinary email as the default way to send a client book.</li>
+    <li><b>Restore Pro separately.</b> Install GroomDay and use the Apple Account that made the purchase, then Settings → <b>Restore purchase</b>. Requesting a restore does not require another payment. If Pro does not return, keep the message and contact support without attaching your client book; do not assume paying again will fix it.</li>
+    <li><b>Restore the book.</b> Settings → <b>Restore from a backup</b>, then select a saved file you trust. This replaces the current book on that device. Review the counts and photo warnings before confirming <b>Replace this daybook?</b></li>
+    <li><b>Check the result.</b> Compare the client count, future appointments and a known service price with the old device. Open familiar before/after photos as well. Keep both the old device and backup until these checks are complete.</li>
   </ol>
 
   <h2>Before you tap Replace</h2>
-  <p>A restore replaces the data already on the new phone. Coming from an empty app that is harmless; but if you have <b>already typed in a few appointments</b> and then restore a different file, those few are gone.</p>
+  <p>A restore replaces the book already on the new phone. Save the current book first if it contains anything you need, including appointments you have just entered. An automatic safety copy is useful, but it is not a reason to discard your own original backup.</p>
   <p><b>From 1.4 onwards</b> the app writes one safety copy of the current daybook before it replaces anything. It appears in the same <b>Restore from a backup</b> list, <b>titled by the moment it was taken</b>, with the line <b>Auto-saved before a change</b> underneath. Picking that row puts things back. Only the latest safety copy is kept.</p>
   <div class="note">
     <b>1.3 and earlier have no safety copy.</b> Before restoring, save the current daybook yourself as well. Extra files cost nothing.
@@ -136,13 +136,13 @@
 
   <h2>Questions that come up</h2>
   <h3>Will an iCloud phone backup bring the app's data back?</h3>
-  <p>Restoring the whole iPhone from a device backup normally brings the app's data with it. The photos, however, live in the app's own storage, so a setup that moves pictures around by hand (or skips them) can end up with gaps. The reliable route is the one on this page: <b>make the app's own backup file and carry it across</b>.</p>
+  <p>This guide covers GroomDay backup files. It does not guarantee a whole-device restore. Check clients, future appointments and familiar photos on the new phone before erasing the old one. Photos missing from the file cannot be restored from it.</p>
 
   <h3>How large is the file?</h3>
-  <p>Clients and appointments alone are a few hundred KB. Versions that carry photos add a few MB per photo, so a library past 500 photos takes a little while to write. Do not close the app while it is saving.</p>
+  <p>Photo count and file sizes affect the backup size. Keep GroomDay open until saving finishes. If saving fails, keep the old device and existing files. Check free space before trying again. An unfinished file is not a verified backup.</p>
 
   <h3>Do the reminder texts my clients receive travel too?</h3>
-  <p>The date, service and price of each appointment travel. The reminder wording is assembled from the appointment each time it is shared, so there is nothing to migrate and nothing to break.</p>
+  <p>Check the recipient and text before you send a reminder. GroomDay saves the booking details, but the backup doesn’t include your message history or confirm delivery.</p>
 
   <h3>Can I trade in the old phone?</h3>
   <p>Only after you have opened clients, appointments and photos on the new phone. Wiping first takes the daybook — and the safety copy — with it.</p>
@@ -152,7 +152,7 @@
     <a class="btn" href="https://apps.apple.com/us/app/id6827575268">View on the App Store</a>
     <a class="btn ghost" href="grooming-day-sheet.html">Try the paper day sheet first</a>
   </div>
-  <p class="fineprint">One-time purchase, no subscription. The free tier covers up to 8 clients with appointments, notes, before &amp; after photos and the weekly takings. No account to create; the data stays on the phone.</p>
+  <p class="fineprint">Free for up to 8 client records, with appointments, notes and before/after photos. A one-time Pro purchase adds unlimited clients, CSV export and the weekly revenue report; your local price is shown in the app. There is no GroomDay account or automatic daybook sync. Copies you export need their own privacy protection.</p>
 
   <h2>Related</h2>
   <ul>
